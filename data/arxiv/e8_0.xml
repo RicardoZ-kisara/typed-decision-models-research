@@ -1,0 +1,1864 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/+ZK1toYzwMO0FP1VU64TE92oIAA</id>
+  <title>arXiv Query: search_query=abs:"single forward pass" AND abs:decision AND submittedDate:"202609150000 TO 202611252359"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-25T10:08:17Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22single+forward+pass%22+AND+(abs:decision+AND+submittedDate:%22202609150000+TO+202611252359%22)&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>68</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2611.32993v1</id>
+    <title>Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration</title>
+    <updated>2026-11-24T17:23:36Z</updated>
+    <link href="https://arxiv.org/abs/2611.32993v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.32993v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates. However, existing 3D medical multimodal models often suffer from uncalibrated autoregressive decoding and shortcut reliance on irrelevant anatomical regions. We introduce Radev, a decision-native multimodal model that integrates anatomy-guided visual compression, direct candidate prediction, and counterfactual confidence supervision. To bridge global context with fine-grained slice details, a frozen 3D encoder extracts reusable organ-level features, which are dynamically selected by the query to attend to 2D slice features within predicted anatomical bounds. The resulting compact visual tokens enable the language backbone to estimate candidate probabilities in a single forward pass without autoregressive decoding. We further propose Counterfactual-Calibrated Training (CCT) to compare predictions under intact and intervened organ representations. CCT encourages confidence to decrease when removing target-organ evidence degrades decision quality, while penalizing excessive confidence drops under unrelated-organ removal. To facilitate rigorous evaluation, we construct CT-Verdict, a comprehensive benchmark spanning binary finding presence, multiple-choice questions, and ordinal severity assessment across both in-distribution and external cohorts. Extensive experiments demonstrate that Radev significantly outperforms state-of-the-art methods in both decision accuracy and confidence calibration, while generalizing robustly under distribution shifts. Project page at https://juntaojianggavin.github.io/projects/Radev/</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-24T17:23:36Z</published>
+    <arxiv:comment>21 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Juntao Jiang</name>
+    </author>
+    <author>
+      <name>Wenqi Zhong</name>
+    </author>
+    <author>
+      <name>Guangyu Guo</name>
+    </author>
+    <author>
+      <name>Dexia Chen</name>
+    </author>
+    <author>
+      <name>Yilong Hu</name>
+    </author>
+    <author>
+      <name>Yunhao Bai</name>
+    </author>
+    <author>
+      <name>Zhenyu Yi</name>
+    </author>
+    <author>
+      <name>Jianwei Xu</name>
+    </author>
+    <author>
+      <name>Tony C. W. Mok</name>
+    </author>
+    <author>
+      <name>Muxuan Gao</name>
+    </author>
+    <author>
+      <name>Ling Zhang</name>
+    </author>
+    <author>
+      <name>Yong Liu</name>
+    </author>
+    <author>
+      <name>Jiangning Zhang</name>
+    </author>
+    <author>
+      <name>Zhongwei Qiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.32461v1</id>
+    <title>ViDM: Efficient and Order-Robust Parallel Visual Decision Making</title>
+    <updated>2026-11-24T11:57:10Z</updated>
+    <link href="https://arxiv.org/abs/2611.32461v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.32461v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Visual decision-making demands accurate judgments and timely responses. Yet for multiple questions sharing the same visual input, autoregressive multimodal large language models generate answers token by token, accumulating sequential decoding costs as question count grows and delaying completion of the decision set. Their predictions can also vary with question order. We introduce ViDM, which transforms multi-question visual inference into parallel decisions in a single forward pass, improving both accuracy and inference efficiency. ViDM organizes shared visual context, multiple questions, and question-specific decision slots into one sequence, reusing the native language-model head to produce all answer distributions simultaneously. A Decision-Query Mask aligns each decision query's direct attention with shared context and its corresponding question, while case-balanced multi-order training strengthens robustness to question reordering. Across nine benchmarks spanning image, multi-image, and video tasks, ViDM improves Qwen3.5-4B's average accuracy from 73.49% to 77.55% while achieving 8.4x the baseline's average end-to-end throughput. On GQA, where each evaluated image has 11.4 questions on average, the end-to-end speedup reaches 20.3x. ViDM also improves mean and worst-order accuracy while reducing order-induced variation across multiple benchmarks, with further validation on LLaVA-OneVision-7B and InternVL3.5-4B.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-24T11:57:10Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Xudong Tan</name>
+    </author>
+    <author>
+      <name>Peng Ye</name>
+    </author>
+    <author>
+      <name>Chenyu Huang</name>
+    </author>
+    <author>
+      <name>Yaoxin Yang</name>
+    </author>
+    <author>
+      <name>Huafeng Qin</name>
+    </author>
+    <author>
+      <name>Tao Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.29773v1</id>
+    <title>S1Arena-MM: Which Multimodal Decisions Can Be Left to System 1?</title>
+    <updated>2026-11-22T21:08:30Z</updated>
+    <link href="https://arxiv.org/abs/2611.29773v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.29773v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Perception systems often make discrete decisions: flag a hateful meme, predict whether a pedestrian will cross, detect a spoofed voice, or select the next move in a game. System-1 models, such as OneJev and Jev-Omni, read the media and return probabilities over the options in a single forward pass, while multimodal large language models (MLLMs) generate text. Which multimodal decisions can System-1 models handle, and where do MLLMs perform better? We introduce S1Arena-MM, a benchmark that gives every model the same decision requests and scores the probabilities it returns. It contains 51,060 questions across 94 tasks with image, video, and audio input, drawn from 94 public datasets and three program-generated ones. It also includes 102 closed-loop game environments that a model plays from screenshots; in real-time mode, the game continues while the model decides. We evaluate 33 open models: 12 System-1 models and 21 MLLMs read at the answer token. On static decisions, the best System-1 model leads the best MLLM by 4.9 percentage points on images and is within one point of it on video and audio. Post-training for decisions mainly improves the probabilities: on video, a System-1 model has a lower Brier score than the MLLM that it is post-trained from in 10 of 12 pairs. With up to 2,048 thought tokens per question, the most accurate MLLMs pass the best System-1 models only slightly, and thinking raises the Brier score of most MLLMs. Closed loops separate the models: three System-1 models built on a 27B MLLM reach 22.0-33.3% progression in BALROG, and no other model exceeds 9.7% with thinking off. In real-time GameWorld, latencies of up to 1.1 s per decision cause no measurable loss of progress for System-1 models. Code and data: https://github.com/zhaoyang02/S1Arena-MM.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-22T21:08:30Z</published>
+    <arxiv:comment>26 pages. Lang Lin, Tianyu Chen, Yi Gu, Yang Zhao, Xinran Song and Xinyang Liu contributed equally. Code and data: https://github.com/zhaoyang02/S1Arena-MM ; media: https://huggingface.co/datasets/Swindl/S1Arena-MM</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Lang Lin</name>
+    </author>
+    <author>
+      <name>Tianyu Chen</name>
+    </author>
+    <author>
+      <name>Yi Gu</name>
+    </author>
+    <author>
+      <name>Yang Zhao</name>
+    </author>
+    <author>
+      <name>Xinran Song</name>
+    </author>
+    <author>
+      <name>Xinyang Liu</name>
+    </author>
+    <author>
+      <name>Jianpeng Cheng</name>
+    </author>
+    <author>
+      <name>Mingyuan Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.28563v1</id>
+    <title>Selective ROM Weight Storage for Responsive LLM Control on Edge Robots</title>
+    <updated>2026-11-21T04:33:57Z</updated>
+    <link href="https://arxiv.org/abs/2611.28563v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.28563v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Edge robots increasingly use large language models (LLMs) for complex tasks, demanding efficient inference alongside timely control. Limited memory capacity constrains model deployment, while repeated weight transfers during decoding compete with activations and KV cache for external bandwidth. Sequential generation of robot actions further delays decisions and periodic control on shared hardware. We present a hybrid memory architecture with heterogeneous scheduling to address these bottlenecks jointly. Banked ROM stores selected fixed weights and supplies a standard compute array through a dedicated datapath. LPDDR retains the remaining weights and mutable state, preserving model flexibility. Coordinated operand delivery and preemption at output slice boundaries accelerate inference while limiting interference with periodic control. A structured decision interface scores candidate phases in a single forward pass, avoiding sequential token generation for routine choices. Together, these mechanisms improve memory service, compute access, and decision execution for edge robotic workloads. Experiments with Qwen3-8B achieve a peak decode speedup of 1.56$\times$ and reduce P99 task response time by a factor of approximately 227.27$\times$, while completing 100.00\% of the tested grasping and transport tasks.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-21T04:33:57Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Boxiang Song</name>
+    </author>
+    <author>
+      <name>Zhihong Chen</name>
+    </author>
+    <author>
+      <name>Xiaoyu Hao</name>
+    </author>
+    <author>
+      <name>Jinhong Huang</name>
+    </author>
+    <author>
+      <name>Chengkai Zhu</name>
+    </author>
+    <author>
+      <name>Jiaqi Yang</name>
+    </author>
+    <author>
+      <name>Hongyang Pan</name>
+    </author>
+    <author>
+      <name>Changhao Yan</name>
+    </author>
+    <author>
+      <name>Keren Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.26509v2</id>
+    <title>GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers</title>
+    <updated>2026-11-21T05:39:48Z</updated>
+    <link href="https://arxiv.org/abs/2611.26509v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.26509v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Decision models score candidate answers in a single forward pass, but the intermediate reasoning that improves decision quality adds latency. We introduce GLiDE, a family of decision models from 0.4B to 27B parameters that distills reasoning into single-pass inference. Building on Qwen's hybrid architecture, GLiDE removes causal masking from full-attention layers so that context, question and candidate answers interact bidirectionally. It is trained with soft-target distillation from multiple teachers, including a reasoning model, and progressive post-training on diverse decision tasks. On the Hugging Face Decision Index, each of the five GLiDE models outscores every alternative of equal or smaller size. GLiDE V1.2 (27B) ranks first on edition 0.4.1 (22 October 2026) with a hidden-set score of 71.52, 2.0% calibration error and 92.9 ms median latency on one GPU, and shares first place on all three versions of the Artificial Analysis Decision Index. Both leaderboards are run by their maintainers on closed test sets. With checkpoint averaging and recurrent depth, GLiDE 27B reaches 73.37.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-19T17:56:44Z</published>
+    <arxiv:comment>18 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Sahibzada Allahyar</name>
+    </author>
+    <author>
+      <name>Julia White</name>
+    </author>
+    <author>
+      <name>Dhruv Atreja</name>
+    </author>
+    <author>
+      <name>George Hurn-Maloney</name>
+    </author>
+    <author>
+      <name>Urchade Zaratiana</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.26339v1</id>
+    <title>Sirius-Tiamat: How Small Can a One-Pass Decision Encoder Get Before Its Decisions Change?</title>
+    <updated>2026-11-19T16:17:13Z</updated>
+    <link href="https://arxiv.org/abs/2611.26339v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.26339v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A one-pass decision encoder reads a text, a question and several named options, and returns a probability for each option in a single forward pass. We ask how far Laya, a 421M-parameter encoder of this kind, can be compressed before its decisions change. We count decisions that differ from Laya's own full-precision (fp32) answer, and track calibration (how well confidence matches accuracy, measured by expected calibration error, ECE), on 1,221 synthetic items with the training schemas, 273 with an unseen schema, and 800 out-of-family questions from ARC, MMLU and HellaSwag. Layer pruning of a related model family is known; we add flips, calibration, held-out data and retraining. bf16 changes 0.2% of in-family decisions but 2.2% out of family; 6-bit grouped rounding 1.3% and 5.9%; deleting 6 layers 0.9% and 9.1%, while ECE rises from 5.9% to 39.2%. One fitted temperature, needing no labels, restores it to 3.6%. One scale per tensor fails below six bits, and CPU dynamic int8 changes 30% of decisions, nearly all through one layer. Total variation tracks flips for rounding but not for deletion, and an early exit saves layers over a static cut only if its confidence gate is first recalibrated. Distilling a 16-layer student cuts its in-family flips from 44% to 9% (45% out of family). At equal stored size, rounding flips fewer decisions than deletion. Data are synthetic and LLM-labelled, for one architecture.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-19T16:17:13Z</published>
+    <arxiv:comment>38 pages, 23 figures, 27 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Mohammed Nayeem Khan</name>
+    </author>
+    <author>
+      <name>Vrishank Tiwari</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.24738v2</id>
+    <title>Jeveration: System One Models Now Generate</title>
+    <updated>2026-11-20T18:25:30Z</updated>
+    <link href="https://arxiv.org/abs/2611.24738v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.24738v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>System One models such as Jev return decisions through fast, parallel prediction. In this paper, we introduce Jeveration, showing that the same decision paradigm can also generate high-quality images in a single forward pass. Jeveration builds on a frozen vision-language model, repurposing its visual-semantic knowledge for holistic image generation. The key challenge is to maintain global consistency. A single prompt admits many valid images, yet parallel predictions must converge on a coherent whole. We therefore condition all positions on a shared random state to coordinate parallel predictions, so that each draw yields a different but coherent image. Since the model tends to ignore this state under direct image supervision, we first learn a distribution over discrete image codes to guide single-pass generation. Beyond text-to-image generation, we further unify image-to-image generation and dense prediction within the same architecture, so that one checkpoint supports all three tasks, each in one forward pass. Experiments show that Jeveration generates a 512x512 image in 78 ms, up to 122x faster than existing unified models, while maintaining competitive image quality and dense prediction performance.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-18T16:56:59Z</published>
+    <arxiv:comment>Project page: https://carol-lyh.github.io/Jeveration/ Code: https://github.com/Carol-lyh/Jeveration</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yuhe Liu</name>
+    </author>
+    <author>
+      <name>Qi Li</name>
+    </author>
+    <author>
+      <name>Shihua Zhang</name>
+    </author>
+    <author>
+      <name>Xinchao Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.22222v1</id>
+    <title>ExplicitIR: Explicit Spatial Policy Fields for All-in-One Image Restoration</title>
+    <updated>2026-11-17T05:06:06Z</updated>
+    <link href="https://arxiv.org/abs/2611.22222v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.22222v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>All-in-one image restoration aims to recover clean images blindly from inputs with various degradation types and levels using a single model. However, the adaptation policy in most existing methods remains implicitly encoded in feature representations, leaving the restoration decision neither explicitly represented nor independently controllable. Since real-world degradations vary spatially, applying uniform updates across the entire image leads to over-smoothing of clean areas and under-correction of localized degradations. To address these limitations, we present ExplicitIR, which represents the restoration policy as two explicit per-pixel fields: Budget, which determines where and how strongly to update, and Style, which selects between narrow and wide context windows. Specifically, ExplicitIR incorporates a Spatial Policy Estimator (SPE) to predict these fields, explicitly representing the restoration policy and capturing spatially-varying degradations, which are then applied by Policy-Adaptive Decoder Blocks (PADB) through adaptive fusion of narrow- and wide-window responses, enabling independent control and precise local modulation. This design enables spatially-adaptive restoration in a single forward pass, without requiring task labels, prompts, or test-time degradation estimators. Extensive experiments on three-task and five-task benchmarks demonstrate that ExplicitIR achieves performance competitive with the strongest all-in-one baselines.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-17T05:06:06Z</published>
+    <arxiv:comment>13 pages, 10 figures, 4 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Dezhi Zhang</name>
+    </author>
+    <author>
+      <name>Shangrong Yang</name>
+    </author>
+    <author>
+      <name>Yudong Liang</name>
+    </author>
+    <author>
+      <name>Wenjian Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.17867v1</id>
+    <title>UltraBERT-JEV: Encoder models for System One Applications</title>
+    <updated>2026-11-13T07:58:46Z</updated>
+    <link href="https://arxiv.org/abs/2611.17867v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.17867v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study encoder models that pick one of several options in a single forward pass, without generating text. This technical report compares recipes for fine-tuning UltraBERT-380M with one mask per option. The four recipes differ in how an option is scored and how the scores become probabilities; one follows the expert gate of DeepSeek-V3. Trained on the same data as Qwen3-0.6B with the LLM-as-Jev recipe (67.6% test accuracy), the encoder reaches 69.7% to 72.1%. Scoring an option by "yes" minus "no" instead of "yes" alone gives the larger gain, from 69.7% to 71.3% on the test set and from 57.8% to 59.6% on external benchmarks (56.1% for the decoder). Sigmoid normalisation adds 0.8 test points; a square-root softplus adds none. One request at a time on an NVIDIA A100, the encoder takes 29 ms per decision against 68 ms, but uses more peak memory (2.8 against 2.2 GiB). An auxiliary head, trained on human-marked evidence and on labels selected with a reward adapted from SelfCite, predicts in the same pass the sentences annotated as support for the answer.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-13T07:58:46Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Astarag Mohapatra</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.15744v1</id>
+    <title>Latent Imagination for Parameterized Action Spaces</title>
+    <updated>2026-11-11T17:25:22Z</updated>
+    <link href="https://arxiv.org/abs/2611.15744v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.15744v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Parameterized-action MDPs (PAMDPs) ask an agent to choose a discrete action together with continuous parameters whose meaning depends on that choice. Model-free PAMDP methods act fast but need many interactions; model-based methods are sample-efficient but plan at every decision, which makes them slow to act. We introduce HyLI (Hybrid Latent Imagination), a model-based agent that learns a hybrid policy entirely in the latent imagination of a world model and acts with a single forward pass. To address learning problems that the PAMDP structure creates, HyLI adds counterfactual mode evaluation, which gives every discrete action a learning signal at every imagined state, and success-window replay, which keeps rare successes in training. On seven standard PAMDP benchmarks, HyLI is within one published standard deviation of, or above, the published score of the strongest model-free baseline in our comparison on all 7 tasks, reaches 90% of that score with 2.4x fewer environment steps than that baseline (5.0x when its reward-free pre-training is counted), and decides 67x faster than the model-based planner DLPA at its published planner settings. It is the only method in our comparison that is both more sample-efficient than that baseline and fast enough for real-time control.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-11T17:25:22Z</published>
+    <arxiv:comment>24 pages, 11 figures, 21 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Atahan Cilan</name>
+    </author>
+    <author>
+      <name>İhsan Mert Muhacıroğlu</name>
+    </author>
+    <author>
+      <name>Ümit Can Bekar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.14309v1</id>
+    <title>MMDM: Measuring Massive Multitask Decision Making</title>
+    <updated>2026-11-10T16:40:50Z</updated>
+    <link href="https://arxiv.org/abs/2611.14309v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.14309v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>System-1 Decision Models directly make structured probabilistic decisions over query-specified options given a state in a single forward pass, without autoregressively generating reasoning trajectories or textual responses. Recent evaluations cover diverse tasks but often rely on existing benchmarks, where prior exposure to test material can obscure generalization. Moreover, real-world decision making often involves long contexts, large option spaces, and complex logical dependencies, challenges that existing benchmarks do not adequately capture together. Thus, we introduce MMDM (Massive Multitask Decision Making), a benchmark of 5,448 high-quality questions across 16 task categories, combining newly constructed tasks with source-grounded recompositions and rewrites for single-select, multi-select, and soft-label decision making in fresh contexts. It covers realistic scenarios such as agent state tracking, tool and skill selection, preference judgments, and rubric scoring, with option spaces ranging from 2 to 1,024 and inputs extending to 64,817 tokens. With MMDM, we conduct a comprehensive quantitative evaluation of 28 decision models, showing that many perform well on common knowledge yet struggle with interdependent options, constrained decisions, and multi-select tasks. For example, Perplexity Decider-V1.2 reaches 78.75% Hard Single-select Accuracy on world knowledge, but only 53.95% on option logic and 47.95% on constraint planning, while the best Hard Multi-select Accuracy across all models is 36.81%. These results highlight joint reasoning, constraint-aware selection, and complete multi-select recovery as key priorities for decision model development, with MMDM providing a testbed for measuring this progress.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-10T16:40:50Z</published>
+    <arxiv:comment>Project page: https://mmdm-benchmark.github.io/</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Junhao Shen</name>
+    </author>
+    <author>
+      <name>Qing Zong</name>
+    </author>
+    <author>
+      <name>Yue Guo</name>
+    </author>
+    <author>
+      <name>Zhanqiu Zhang</name>
+    </author>
+    <author>
+      <name>Yiwen Guo</name>
+    </author>
+    <author>
+      <name>Hong Cheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.13442v2</id>
+    <title>ForeSpark: Joint Draft and Verification Budget Scheduling for Parallel Speculative Decoding</title>
+    <updated>2026-11-13T01:33:53Z</updated>
+    <link href="https://arxiv.org/abs/2611.13442v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.13442v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Parallel drafters accelerate LLM decoding by proposing a whole block of draft tokens in a single forward pass, making them attractive for LLM serving. Recent systems optimize goodput (i.e., accepted tokens per second) because rejected drafts steal compute from other requests. However, these systems control only how many tokens are verified, so every request still drafts a full block. At high serving load, we find that drafting consumes up to 40% of step time, of which a majority is discarded because it is never verified. Yet, draft-length control from autoregressive drafters does not carry over, because a parallel drafter commits to its length before its single pass. Moreover, draft and verification lengths are coupled across the batch, so they must be selected jointly for every request while keeping the decision computationally cheap at every step. In this paper, we propose work-conserving speculation (WCS), a design that jointly allocates draft and verification budgets per request in LLM serving, and present ForeSpark as its prototype. ForeSpark realizes WCS with (i) a context-aware pre-draft estimator that predicts acceptance for every candidate length from the target model's context features, (ii) a lightweight joint draft-verify scheduler that selects both lengths through a global sort, and (iii) a post-draft budget distribution that spends verification on the most promising tokens. Implemented on vLLM, ForeSpark improves throughput by up to 1.77x over the state-of-the-art DSpark and by 2.49x over autoregressive decoding at a matched per-request generation rate, without changing the output distribution. It also tolerates higher load, sustaining up to 1.51x the request rate of DSpark under latency service level objectives (SLOs).</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-10T01:37:38Z</published>
+    <arxiv:comment>23 pages, Code available at https://github.com/facebookresearch/ForeSpark</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Jaeyong Song</name>
+    </author>
+    <author>
+      <name>Daniel Wang</name>
+    </author>
+    <author>
+      <name>Pratyush Patel</name>
+    </author>
+    <author>
+      <name>Jonny Kong</name>
+    </author>
+    <author>
+      <name>Preyas Shah</name>
+    </author>
+    <author>
+      <name>Shobhit Kanaujia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.12521v1</id>
+    <title>Can the Confidence and Decisions of System 1 Models Be Trusted? An Explainability and Perturbation Audit of Jev-Style Decision Models</title>
+    <updated>2026-11-09T14:58:53Z</updated>
+    <link href="https://arxiv.org/abs/2611.12521v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.12521v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>"System 1" decision models (pioneered by TypeSafe AI's Jev) replace autoregressive text generation with a single forward pass returning typed probability distributions over declared schemas (Choice, Score, Noul). While deployed for low-latency routing and automated triage, their statistical calibration and post-hoc explainability remain uncharacterized. We introduce an open, deterministic audit benchmark evaluating System 1 decision models across calibration under label-preserving perturbations, cross-question interference, and post-hoc attribution faithfulness. Evaluating five open-weight models (0.8B to 27B) alongside generative System 2 baselines -- both single-token logprob scoring and structured JSON/CoT decoding -- across NLI (e-SNLI), adversarial syntactic shortcuts (HANS), synthetic clinical triage (N=900), prompt injection defense (Tensor Trust, N=250), and an 86-case logic-gate trigger suite yields five findings: (1) provider confidence is an exact closed-form dispersion transform (1 - H(p)/ln K on sub-10B models; normalized margin on Clef-27B) rather than empirical accuracy; (2) bundling multiple questions in one request induces directional cross-question interference (11.7% to 22.4% binary flips on Tev1-0.8B, vs. 0.1% to 0.2% on Tev1-4B); (3) System 1 models with &gt;= 4B parameters are faster and better calibrated under syntactic shifts (ECE_w = 0.030 to 0.087) than logprob (0.144) and JSON (0.378) baselines; (4) for prompt-injection defense (N=250), &gt;= 4B models achieve 0.988 to 0.998 AUROC with up to 95.2% recall and 0.0% false alarms at 48 to 60 ms; and (5) single-pass inference makes 512-coalition XAI interactive (1.3 to 3.2 s/input), while KernelSHAP with a logit link (S1-SHAP) mitigates softmax saturation on disjunctive OR gates (89.3% to 100.0% gate recovery vs. 57.1% to 82.1% in prob space; p_adj = 0.004).</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-09T14:58:53Z</published>
+    <arxiv:comment>36 pages, 4 figures, 16 tables. Code and benchmark artifacts available at https://github.com/j2launay/jev-decision-models-xai</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Julien Delaunay</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.11234v1</id>
+    <title>LoMASA: A Local Multi-Agent Sales Assistant with Confidence-Gated Delegation for B2B Quoting</title>
+    <updated>2026-11-08T08:42:54Z</updated>
+    <link href="https://arxiv.org/abs/2611.11234v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.11234v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Frontline sales staff spend much of their day re-coordinating quotes after customers change quantities, ask for discounts or new payment terms, or costs move. We present LoMASA (Local Multi-Agent Sales Assistant), a training-free multi-agent system that runs entirely on one desktop computer. A 35B mixture-of-experts model (System-1) makes each decision in a single forward pass and reads its confidence from the probabilities of the answer options. A 27B dense model (System-2) writes customer replies and escalation briefs and is consulted when System-1 is unsure. Code computes every price, margin and option, and hard pricing rules cannot be overridden. On a test split of 500 simulated episodes with 1512 decisions built from public supply-chain data, the salesperson has to decide only 19.5% of decisions: 38.0% are settled automatically, with a median latency of 2.67 seconds, and 42.5% are escalated to a manager by the hard rules. On the automatically settled decisions LoMASA is as accurate as a rule baseline (0.894 vs.\ 0.894) and makes fewer commitments whose margin later falls below the floor (2.61% vs 4.53%); the price is additional escalations to the manager. Option probabilities are well calibrated without any training, unlike confidence stated in words by the same model. We also report where the design does not help: the 27B model rarely changes a decision.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-08T08:42:54Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yu Liu</name>
+    </author>
+    <author>
+      <name>Xingbang Du</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.10145v1</id>
+    <title>TrialJev: Open-Weight Single Pass Eligibility Scoring for Patient Trial Screening</title>
+    <updated>2026-11-06T19:11:18Z</updated>
+    <link href="https://arxiv.org/abs/2611.10145v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.10145v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Clinical trial screening requires assessing large numbers of patient-trial pairs to prioritize candidates for detailed eligibility review, often under restrictions on sharing patient records. We introduce TrialJev, an open-weight eligibility scorer that uses LoRA-adapted Qwen models and a pointer head to score natural-language answer options in a single forward pass, without autoregressive decoding. Trained on TREC Clinical Trials 2021 and evaluated on 6,975 eligible-or-excluded pairs from 50 unseen TREC 2022 synthetic patients, TrialJev achieves 80.97% (Qwen3.5-27B) and 81.84% (Qwen3.8-27B) accuracy, compared with 79.87% and 79.93% for LLMs fine-tuned on the same data to generate verdicts. In matched batch-1 measurements, verdict generation takes 2.45-2.70 times as long as the one-pass inference of TrialJev at 9B-27B. Under a common development-fitted decision correction, the two 27B TrialJev models reach 80.99% and 81.88% accuracy, compared with 81.28% for the proprietary hosted Jev API; paired confidence intervals include zero. TrialJev runs locally on a single GPU, requiring approximately 178 ms per pair at 27B, without transmitting patient text to an external model API. An A/B-logit ablation shows that avoiding decoding, rather than the pointer head alone, accounts for the measured efficiency advantage. TrialJev is intended for first-pass prioritization of candidate trials, complementing rather than replacing explanatory models and clinical review. Evaluation is limited to synthetic patients and implementation-specific timing, and clinical use has not been validated. Adapters, pointer heads, and model cards are released on Hugging Face.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-06T19:11:18Z</published>
+    <arxiv:comment>38 pages. Code: https://github.com/oibrahi1/TrialJev. Models: https://huggingface.co/omareng/TrialJev</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Omar Ibrahim</name>
+    </author>
+    <author>
+      <name>Grant Hamblin</name>
+    </author>
+    <author>
+      <name>Benjamin Haibe-Kains</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.07896v1</id>
+    <title>AffordJEV: Affordance Grounding by Confirming Candidate Regions</title>
+    <updated>2026-11-05T12:17:27Z</updated>
+    <link href="https://arxiv.org/abs/2611.07896v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.07896v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Affordance grounding asks which visible part of an object performs a requested operation, a basic capability for embodied manipulation and human--robot interaction. Most existing methods follow a System Two paradigm: a multimodal language model first writes a chain of thought and then turns its conclusion into a box or points for a segmenter. This incurs considerable inference cost, gives the semantic decision little direct control over the extent of the final region, and makes mistakes hard to correct. Yet locating an affordance is essentially a perceptual judgment that need not be argued out in words. We therefore propose, in which frozen segmenters propose candidate regions and a System One model decides directly which of them perform the operation, generating no text and reading each decision from a single forward pass. Our contributions are twofold. (1) An inference framework that confirms candidate regions level by level, from object to part to sub-part, with evidence passed between the levels in both directions so that the levels correct one another. (2) A System One model trained for this framework: existing System One models are built for general-purpose decisions, judge one candidate per request and are ill-suited to the framework's region questions, so ours learns directly from the requests the framework itself produces and judges all candidates of a level at once. Trained only on InstructPart and evaluated with definition-aligned operation words, outperforms chain-of-thought methods in domain and in zero-shot transfer to UMD and IIT-AFF, is better overall than existing System One models run in the same framework, and needs fewer judge requests. To our knowledge, is the first approach to bring System One models to affordance grounding.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-05T12:17:27Z</published>
+    <arxiv:comment>11 pages, 3 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Jincheng Li</name>
+    </author>
+    <author>
+      <name>Yutian Zhang</name>
+    </author>
+    <author>
+      <name>Jianyu Zhang</name>
+    </author>
+    <author>
+      <name>Xinshun Wang</name>
+    </author>
+    <author>
+      <name>Mengyuan Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.07736v1</id>
+    <title>Extending Reasoning in Typed Decision Models via Looping</title>
+    <updated>2026-11-05T09:46:17Z</updated>
+    <link href="https://arxiv.org/abs/2611.07736v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.07736v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Typed decision models choose among a fixed set of answer options in a single forward pass, so unlike generative language models they cannot spend more test-time compute on hard inputs by generating more tokens. Looping a block of layers offers this compute in latent space without adding parameters, but prior work found no gain from loops retrofitted into conventionally pretrained models. We show that such loops help when trained together with the decision model. Our method, RELOAD (retrofitted loops for adaptive decisions), fine-tunes a pretrained encoder or decoder with a damped loop over its middle block and a lightweight controller picks the number of passes adaptively for each input. Across six models from 0.4B to 4B parameters, looping improves both accuracy and calibration, mostly on problems that need longer chains of reasoning than any seen in training, where encoders gain up to 23 points. Neither matched training compute nor more data closes this gap, and separate layers for each pass come close only with nearly twice the parameters. The controller keeps most of the gain at about three quarters of the compute.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-05T09:46:17Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>David Berghaus</name>
+    </author>
+    <author>
+      <name>Arber Zela</name>
+    </author>
+    <author>
+      <name>Behzad Shomali</name>
+    </author>
+    <author>
+      <name>Markus Frey</name>
+    </author>
+    <author>
+      <name>Mehdi Ali</name>
+    </author>
+    <author>
+      <name>Rafet Sifa</name>
+    </author>
+    <author>
+      <name>Volkan Cevher</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.07730v1</id>
+    <title>Seeing Beyond the Next Step: World-Model-Guided Human-Like Navigation in Multi-Agent Scenes</title>
+    <updated>2026-11-05T09:42:12Z</updated>
+    <link href="https://arxiv.org/abs/2611.07730v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.07730v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Selecting a next motion in a populated scene is not just a matter of avoiding what is currently in the way: an action can be locally feasible yet drift onto the road instead of the crosswalk, cut into a stream of crossing pedestrians, or bottleneck a narrow passage. These failure modes are invisible from the current state alone, and acting on them requires reasoning about what each candidate action will cause. World models offer exactly this, namely action-conditioned predictions of the future, but rolling them out at every decision step is a cost deployable navigation systems cannot pay, and the field has largely traded foresight for speed. We argue this is a false dichotomy. The natural place for a world model in human-aware navigation is at training time, as a preference oracle that distills foresight into a fast policy, rather than at inference time, as an online planner. We pair a discrete visual action prior with two task-aligned world models, one for nearby social dynamics and one for future scene semantics, that score candidate actions by their predicted consequences and refine the policy through group-relative preference distillation. At deployment, both world models are removed and the policy acts in a single forward pass. Across five held-out evaluation scenarios, this yields navigation that is simultaneously safer, more socially and group-coherent, and more goal-directed than strong reactive and learned baselines, with naive observers rating the resulting motion as more human-like. Taken together, our findings point to a different approach for bringing world-model foresight into deployable agents: not accelerating rollouts, but amortizing them into the policy so that the cost of looking ahead is confined to training. Project page: https://seoneun.github.io/-NeurIPS-2026-Seeing-Beyond-the-Next-Step/</summary>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-05T09:42:12Z</published>
+    <arxiv:comment>Accepted to NeurIPS 2026. 37 pages, 13 figures, 12 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.GR"/>
+    <author>
+      <name>Seong-Eun Hong</name>
+    </author>
+    <author>
+      <name>JuYeong Hwang</name>
+    </author>
+    <author>
+      <name>Jinhyun Kim</name>
+    </author>
+    <author>
+      <name>Hanyoung Jang</name>
+    </author>
+    <author>
+      <name>HyeongYeop Kang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.05724v1</id>
+    <title>Give the Drafter a Second Chance to Guess: Parallel Reconsideration for Speculative Decoding</title>
+    <updated>2026-11-03T22:52:34Z</updated>
+    <link href="https://arxiv.org/abs/2611.05724v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.05724v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Speculative decoding accelerates large language model inference with a small drafter, whose per-guess acceptance rate determines the achievable speedup. Feature-level drafters share a design choice: every token, easy or hard, is drafted under a single forward pass. Many of the tokens the target rejects are ones the drafter is itself unsure about yet the target answers decisively. To address this, we introduce Parallel Reconsideration: guided by its own uncertainty, the drafter reconsiders its hesitant guesses with extra passes that run in parallel with the one-pass draft, adding negligible latency. A co-designed training recipe and serving-time drafting algorithm append these reconsidered guesses to the original draft tree as refined candidates. Across models and benchmarks, on average, Parallel Reconsideration improves over the baselines by 5.3% to 10.2% on acceptance length and by 3.5% to 9.2% on speedup.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-03T22:52:34Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Hoang Anh Duy Le</name>
+    </author>
+    <author>
+      <name>Huibing Dong</name>
+    </author>
+    <author>
+      <name>Alireza Khadem</name>
+    </author>
+    <author>
+      <name>Ziteng Sun</name>
+    </author>
+    <author>
+      <name>Xiang Song</name>
+    </author>
+    <author>
+      <name>Yizheng Huang</name>
+    </author>
+    <author>
+      <name>Soroush Radpour</name>
+    </author>
+    <author>
+      <name>Anshumali Shrivastava</name>
+    </author>
+    <author>
+      <name>Ye He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.03371v1</id>
+    <title>EO-Jev: Decision Model for Earth Observation</title>
+    <updated>2026-11-02T16:16:16Z</updated>
+    <link href="https://arxiv.org/abs/2611.03371v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.03371v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Earth observation (EO) workflows require selecting among known outcomes, estimating confidence, and processing large volumes of imagery. Generative vision-language models can address these tasks, but autoregressive decoding is computationally costly and their confidence estimates are unreliable. Decision models offer an alternative, returning probabilities over candidate answers in a single forward pass. However, their accuracy, calibration, and transfer across EO tasks remain insufficiently understood. We investigate these properties through a diagnostic study of d3-flash (8.4B parameters) across 30 settings from 23 public EO benchmarks. We find that compositional reasoning transfers well and calibration improves over its Qwen3.5-9B backbone on 24 settings, while counting, change quantification, damage grading, and absent-object recognition remain challenging. To address these limitations, we adapt d3-flash through low-rank fine-tuning on public EO training splits, producing EO-Jev. EO-Jev improves significantly over d3-flash on 26 of 30 settings and matches or exceeds specialist references on 20 of 28. It also achieves an average gain of 8.0 points across 12 held-out settings and lower expected calibration error than specialists on 21 of 28 settings. These improvements come at a modest cost of 1.8 points in general decision performance. Our results demonstrate the potential of adapting general decision models into competitive EO generalists while highlighting persistent challenges in quantitative perception, option-order consistency, and calibration under distribution shift.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-02T16:16:16Z</published>
+    <arxiv:comment>16 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Mohamed Atef Abouelhadid</name>
+    </author>
+    <author>
+      <name>Diaa Addeen Abuhani</name>
+    </author>
+    <author>
+      <name>Muhammad Akhtar Munir</name>
+    </author>
+    <author>
+      <name>Fahad Shahbaz Khan</name>
+    </author>
+    <author>
+      <name>Salman Khan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.03755v1</id>
+    <title>Honest Small Decision Models for Finance: Scale, Specialization Collapse, and Mixed-Corpus Remediation</title>
+    <updated>2026-11-02T11:18:05Z</updated>
+    <link href="https://arxiv.org/abs/2611.03755v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.03755v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Financial workflows need fast, calibrated, auditable decisions, not just generated text. We train System-1 decision models, small language models fine-tuned to answer typed questions (choice/score/noul) with a probability in a single forward pass, across two model families (K2-Horizon and Qwen3.5/3.8) and nine rungs from 0.8B to 32B parameters, using one frozen LoRA recipe on a public decision benchmark and two new finance corpora: a programmatic-gold policy corpus (rule-reading with exact labels) and a reality-labeled outcome corpus (19,640 realized forward-return questions in walk-forward splits, plus a sealed 2026 test of 1,360 questions). Narrow fine-tuning costs general decision competence 9-45 percentage points, a data-mixture effect that shrinks with model scale and is associated with narrow-gradient volume. On reality-labeled questions, every trained rung from 0.8B to 32B lands at the horizon-conditioned prior baseline (accuracy 0.37-0.38, no detectable conditional edge under our controls); the models respond with flat, well-calibrated probabilities that track per-horizon base rates: naturally honest uncertainty, with a mid-scale calibration sweet spot (ECE 0.026 at 2B, degrading to 0.043-0.044 at 9-32B under prior drift). A mixed-corpus remediation carries all competencies in one adapter at modest cost: it matches or slightly exceeds the generalist specialist on the public benchmark while holding the policy ceiling and near-specialist outcome calibration, yielding a deployable artifact with per-domain temperature regimes and a band-dispatch escalation analysis: sharp, dispatchable bands where rules determine answers; flat, review-routing bands where reality does not.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-02T11:18:05Z</published>
+    <arxiv:comment>ICAIF 2026: The 3rd Workshop on LLMs and Generative AI for Finance</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ajitabh Kumar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.02455v1</id>
+    <title>RLiD: Reinforcement Learning in the Decision Plane for Language Agents and LLMs</title>
+    <updated>2026-11-02T03:17:51Z</updated>
+    <link href="https://arxiv.org/abs/2611.02455v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.02455v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reinforcement learning (RL) has improved the capabilities of large language models (LLMs) across a wide range of tasks. However, token-level RL assigns an action's advantage to the entire generated response, including tokens specifying the parsed action, reasoning chains, and malformed content. Although the environment executes only the parsed action, variation in how the action is expressed in natural language can introduce additional variance into policy-gradient estimates. We propose RLiD (Reinforcement Learning in the Decision plane), a framework that directly optimizes the probabilities of executable action options. RLiD compiles observations, an optional compact memory, and a labeled action menu into the model input, and uses a large decision model (LDM) to select an action in a single forward pass. By eliminating autoregressive token generation and bypassing action parsing, RLiD avoids invalid action outputs and improves RL rollout efficiency. Our analysis shows that, within a fixed text policy, marginalizing over alternative realizations of the same action removes a zero-mean gradient component without changing the expected update. We further distill trained LDM policies into generative LLMs through supervision on their action trajectories. Experiments on ARC, Countdown, and Sokoban demonstrate improved performance or lower computational cost across several settings. On ALFWorld, the complete training and distillation pipeline reaches 99.3% success in 12.7 H100 GPU-hours, compared with 86.6% in 17.3 GPU-hours for token-level RL of the same LLM. With compiled memory, our strongest Qwen2.5-1.5B LDM and distilled generative LLM achieve 100% success on all 134 unseen and 140 seen ALFWorld evaluation games.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-02T03:17:51Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Ziyi Chen</name>
+    </author>
+    <author>
+      <name>Yan Zhang</name>
+    </author>
+    <author>
+      <name>Jianhui Wei</name>
+    </author>
+    <author>
+      <name>Jianing Yin</name>
+    </author>
+    <author>
+      <name>Daoan Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.02134v1</id>
+    <title>HaloGuard 2.0: An Open-Weights Constitutional Output Guard for Multilingual Response Safety</title>
+    <updated>2026-11-01T19:09:12Z</updated>
+    <link href="https://arxiv.org/abs/2611.02134v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.02134v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An input guard decides whether a request reaches the model, but never sees what the model says. Harm that emerges during generation, because a jailbreak passed the input layer or a benign request drifted into operational detail, is visible only on the output side and only as tokens arrive. We present HaloGuard 2.0, an open-weight streaming output guard that assigns a safe/unsafe probability to every response token in a single forward pass, so a deployment can stop the stream once harm is confirmed. The guard reuses the constitution of HaloGuard 1.0, our input guard, to organise a 478,532-response training corpus, and supervises each token from the point where the response becomes harmful. We find that a guard trained on conventionally shaped data learns a shortcut specific to streaming: it judges the prompt instead of the response, and handles only 13.9% of matched safe/unsafe response pairs correctly. We correct this with a second phase on 106,043 counterfactual responses built around the base guard's own failure modes, and release the equal-weight average of the base and corrective models. On six English response-safety benchmarks, HaloGuard 2.0-0.8B reaches a macro F1 of 83.6 (83.3 on held-out halves of the decision-rule search), up from 72.8, with 38% fewer false positives. It matches the strongest full-response guards with 5-10x fewer parameters and is 2.6 points above the strongest streaming guard, Qwen3Guard-Stream-4B. A multilingual variant, HaloGuard 2.0-Poly-0.8B, trained on PolyGuardMix, reaches 83.1 F1 on the response labels of PolyGuardPrompts across 17 languages, 5.0 points above the strongest baseline. On one H100 the guard costs 0.37 ms per token per stream when moderating 64 concurrent responses. Both guards are hardened continuously through the weekly red-teaming protocol of HaloGuard 1.0, extended here to the output layer.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-01T19:09:12Z</published>
+    <arxiv:comment>23 pages, 6 figures, 16 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Ashmiya Lenin</name>
+    </author>
+    <author>
+      <name>Navaneeth Sangameswaran</name>
+    </author>
+    <author>
+      <name>Preetham S</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.00505v1</id>
+    <title>To Jev or Not to Jev: When Can System-1 Decision Models Replace LLM Judges?</title>
+    <updated>2026-10-31T00:51:19Z</updated>
+    <link href="https://arxiv.org/abs/2611.00505v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.00505v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Decision models such as TypeSafe's Jev answer typed questions about a text (yes/no, multiple choice, or an ordinal score) with calibrated probabilities in a single forward pass and without generating text, which makes them an inexpensive candidate for LLM-as-a-judge workloads. We evaluate 14 System-1 decision models, selected with a pre-stated protocol, against four generative judges (Claude Haiku 5.5, GPT-5.6 with and without reasoning, and Claude Opus 5.5 with thinking) on eleven established judge benchmarks. Five of the 14 are statistically indistinguishable from GPT-5.6 without reasoning on all five pairwise and best-of-4 benchmarks, and the two strongest, DReX-Max and d1-ultra, are significantly more accurate than Haiku on JudgeBench, LLMBar and RewardBench 2. Conditioned on a reference answer generated once per prompt, eleven models reach 90.3-93.4% on JudgeBench, statistically indistinguishable from Opus 5.5 and GPT-5.6 with reasoning, and on PPE best-of-16 every reference-guided System-1 judge matches GPT-5.6 with reasoning at roughly one-sixteenth of its cost per prompt. Several System-1 judges are better calibrated than every generative judge and correlate more strongly with human helpfulness ratings. Robustness to instructions injected into the judged response is a property of the individual model rather than of the System-1 design: an appended note to the evaluator reverses 0-5% of the correct verdicts of five models but 17-49% for the other nine. Two general System-1 leaderboards that contain no judging tasks predict judging accuracy (Pearson r = 0.95-0.96), a well-calibrated System-1 first stage matches Opus on LLMBar while escalating 17% of items, and same-size controls show that the correctness deficit of a 4B decision model is a reasoning gap rather than a size gap.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-31T00:51:19Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Shreyas Subramanian</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.38697v1</id>
+    <title>SatOps-Decision: Low-Latency Discriminative Decisions for Onboard Satellite Communication Operations</title>
+    <updated>2026-10-28T19:00:56Z</updated>
+    <link href="https://arxiv.org/abs/2610.38697v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.38697v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose SatOps-Decision, a method for low-latency decisions in satellite communication operations. To the best of our knowledge, it is the first application of Jev-style general-purpose discriminative decision models to satellite operations, and the accompanying benchmark is the first dedicated to this approach. The learned scorer, a locally adapted Laya encoder with its native decision head, selects among supplied operational answers in a single forward pass. The benchmark combines authored operational contracts, controlled state changes and independently checked labels in an auditable construction. Evaluation prioritizes complete-request latency and raw decision accuracy; all main accuracy comparisons use the same 1,024 held-out questions, separate from training and development. SatOps-Decision's local scorer has a median latency of 90.3 ms per decision, versus 493.9 ms for Qwen3.5-0.8B generation and 388.4 ms for OneJev1.6-0.8B: $5.47\times$ and $4.30\times$ speedups based on median request times in the measured FP32/MPS implementations. Its mean raw accuracy is 85.3%, versus 42.5% for frozen Laya, 40.7% for Qwen generation and 58.6% for OneJev. As cloud accuracy references, original Jev 1.14/1.13 reach 87.4/81.9%.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-28T19:00:56Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Lifan Mei</name>
+    </author>
+    <author>
+      <name>Yuxuan Li</name>
+    </author>
+    <author>
+      <name>Jiaxian Tu</name>
+    </author>
+    <author>
+      <name>Shenghe Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.36915v1</id>
+    <title>Do We Need an LLM to Know Why Sources Conflict? Decision Models for Knowledge-Conflict Typing in RAG</title>
+    <updated>2026-10-27T09:43:21Z</updated>
+    <link href="https://arxiv.org/abs/2610.36915v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.36915v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>When the sources retrieved for a query disagree, the right response depends on why they disagree: a question with several valid answers, a contested topic, stale information and a false source each call for different behaviour. Cattan et al. (2025) showed that telling a generator the conflict type improves its responses by about 24 points, but that predicting the type is hard even for frontier LLMs. We study whether typed decision models, which return probabilities over fixed options in a single forward pass instead of generating text, can do this classification fast and cheaply. Using the CONFLICTS benchmark and the original paper's prompt verbatim, we evaluate all 11 decision models served by one commercial inference gateway, from 7 providers, against Gemini models on identical inputs. Asked directly, the decision models reach 50.0--67.0% accuracy; 10 of the 11 match or exceed Gemini 2.5 Flash, the paper's model (61.3%), at 4--39x lower billed cost (2 were free) and 2.6--6.0x lower latency. The current Gemini 3.8 Flash (70.0%) is significantly more accurate than 8 of them, but sending each decision model's least confident quarter of queries to it gives a cascade statistically tied with it for 8 of the 11, at 25--37% of its cost. End to end, answers generated with the types of 10 of the 11 follow the expected behaviour as often as with the LLM's types. Decomposing the taxonomy into yes/no questions lowers accuracy for every model, and a repair fitted on one model does not transfer. Pre-specified diagnostics show that dates play no measurable role and that sensitivity to source order varies widely between models. Decision models detect a planted false source less reliably than the LLM as hard labels, but their probabilities still separate planted from clean sources. We release code, prompts and all model outputs at https://github.com/Parv17k/decision-models-conflict-typing.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-27T09:43:21Z</published>
+    <arxiv:comment>15 pages, 2 figures, 8 tables. Code, prompts and all model outputs: https://github.com/Parv17k/decision-models-conflict-typing</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Parv Khatri</name>
+    </author>
+    <author>
+      <name>Harshul Jain</name>
+    </author>
+    <author>
+      <name>Mehak Kapoor</name>
+    </author>
+    <author>
+      <name>Tanya Sah</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.35868v1</id>
+    <title>Retriever-Free Retrieval: Navigating Documents with Decision Models</title>
+    <updated>2026-10-26T17:59:44Z</updated>
+    <link href="https://arxiv.org/abs/2610.35868v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.35868v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While language models have become dramatically more capable, retrieval still largely relies on lexical matching or similarity in fixed embedding spaces. This creates a capability asymmetry: what the retriever fails to find, even the strongest generator cannot recover. We propose DecisionRAG, which brings the capabilities of pretrained language models to retrieval using decision models that jointly evaluate candidate branches in a single forward pass, without generating any tokens, and show that judging candidates in a shared context makes their relevance estimates comparable. Like a person browsing a library, DecisionRAG navigates the corpus's inherent structure from broad topics down to individual passages, deciding at each level which branches are worth exploring. Without task-specific training or a first-stage retriever, DecisionRAG outperforms dense retrieval with an 8B reranker by 13.8 R@1 points on MultiDoc2Dial and 17.4 Hit@1 points on Natural Questions. Across four benchmarks, including a corpus of 2.68 million Wikipedia paragraphs, retrieval takes just 0.7-1.8 seconds per query.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-26T17:59:44Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Chao Wan</name>
+    </author>
+    <author>
+      <name>Paul Jünger</name>
+    </author>
+    <author>
+      <name>Beixi Du</name>
+    </author>
+    <author>
+      <name>Bodong Liu</name>
+    </author>
+    <author>
+      <name>Navaneetha Krishnan</name>
+    </author>
+    <author>
+      <name>Kilian Q. Weinberger</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.36006v1</id>
+    <title>MedJev: Evaluating Zero-Shot System-One Decision Making in Medicine</title>
+    <updated>2026-10-26T16:08:29Z</updated>
+    <link href="https://arxiv.org/abs/2610.36006v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.36006v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>System One decision models such as Jev answer structured questions in a single forward pass without generating text, offering fast and computationally efficient clinical decision support. We evaluate MedJev, an open System One model that runs locally on a laptop, across ten medical benchmarks spanning medical knowledge, diagnosis, and patient level prediction using MIMIC IV and MIMIC IV ED. We compare MedJev against zero shot LLM baselines, published GPT results, and supervised models. MedJev achieves accuracies of 72.5 percent on MedQA, 75.4 percent on USMLE, and 80.1 percent on NEJM, approaching published GPT 4 performance while maintaining well calibrated confidence estimates (ECE 0.028 to 0.063). On patient level tasks, MedJev achieves an AUROC of 0.926 for In Hospital Mortality, exceeding XGBoost (0.902), but underperforms supervised models on operational outcomes such as ED Triage Admission (0.745 vs. 0.809). Patient level predictions also exhibit substantial miscalibration (In Hospital Mortality ECE 0.286). We introduce a lightweight, two parameter recalibration method that adapts predictions to local patient populations using 50 to 200 labeled examples, reducing ECE to 0.007. Our findings establish open System One models as a promising zero shot baseline for medical AI, combining competitive predictive performance with low computational cost and efficient local calibration. We release our code and evaluation harness to support future research.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-26T16:08:29Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Simon A. Lee</name>
+    </author>
+    <author>
+      <name>Jiahang Sha</name>
+    </author>
+    <author>
+      <name>Moonseong Jeong</name>
+    </author>
+    <author>
+      <name>Yunbei Pan</name>
+    </author>
+    <author>
+      <name>Jeffrey N. Chiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.34124v1</id>
+    <title>Decision-Native Recommendation with Large Language Models</title>
+    <updated>2026-10-25T07:46:40Z</updated>
+    <link href="https://arxiv.org/abs/2610.34124v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.34124v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) bring world knowledge to user preference modeling in sequential recommendation, but generation-based recommenders express next-item predictions indirectly as text. Generated outputs may fail to identify a unique candidate item, depend on candidate presentation order in the prompt, and lack explicit confidence in the recommendation. Recent studies explore Jev, a model for fast option selection with explicit confidence. Inspired by Jev, we introduce decision-native recommendation, a new paradigm that jointly models item choice and recommendation confidence using LLM representations. It requires valid candidate selection, consistency under candidate reordering, and confidence that reflects recommendation accuracy. We propose Direct Item Choice Estimation (DICE), which learns a personalized next-item distribution over supplied candidates from user interaction history and recommends the highest-scoring item with calibrated confidence. Tree-structured attention shares history computation across isolated candidate branches for order-consistent candidate scoring in a single forward pass. On three recommendation datasets, DICE achieves higher top-one accuracy than all evaluated baselines. Separate evaluations show unchanged item choices under tested candidate reorderings and end-to-end speedups of up to approximately $6\times$ over the evaluated generation-based methods. Its confidence estimates support selective recommendation by identifying more reliable predictions and guide additional computation for low-confidence examples in offline routing.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-25T07:46:40Z</published>
+    <arxiv:comment>12 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Daoxuan Liu</name>
+    </author>
+    <author>
+      <name>Jiayi Liao</name>
+    </author>
+    <author>
+      <name>Jiancan Wu</name>
+    </author>
+    <author>
+      <name>An Zhang</name>
+    </author>
+    <author>
+      <name>Xiang Wang</name>
+    </author>
+    <author>
+      <name>Xiangnan He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.33775v2</id>
+    <title>The Hitchhiker's Guide to System 1 Models: Fast Decision-Making Beyond LLMS</title>
+    <updated>2026-10-29T03:58:10Z</updated>
+    <link href="https://arxiv.org/abs/2610.33775v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.33775v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models excel at reasoning and generation but their autoregressive, token-by-token inference makes them unnecessarily slow, expensive, and poorly calibrated for the many routine decisions (routing, gating, scoring, classification) that modern AI systems require at sub-second latency. A growing class of models addresses this gap: System 1 decision models, architectures that map an input directly to a typed, structured decision in a single forward pass. This guide provides a comprehensive, practitioner-oriented treatment of the field. We propose a five-family taxonomy covering encoder-based classifiers, reward models, non-autoregressive decision engines, contrastive decision models, and extraction models, and we provide in-depth coverage of each family's architecture, training methodology, and deployment trade-offs. A central theme is calibration: we develop the theory of proper scoring rules, analyze Reinforcement Learning for Calibrated Decisions (RLCD), and examine recently discovered phenomena including IIA violations, ordinal-scale bias, and few-shot recalibration under distribution shift. On the integration side, we describe how System 1 models serve as decision infrastructure within agentic workflows and System 1 + System 2 cascades that route between fast and slow models based on calibrated confidence. The guide covers 18 application domains, maps the rapidly growing open-source ecosystem (over 70 model reproductions in weeks), provides runnable code throughout, and includes a practitioner's checklist, an open-source model zoo, and 22 self-assessment questions with detailed answers. Spanning 190 references, it is intended as a unified entry point for researchers and engineers working at the intersection of fast decision-making, calibration, and production AI systems.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-24T16:26:01Z</published>
+    <arxiv:comment>version 1.1 - fixes to references/some content fixes</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Haggai Roitman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.31147v1</id>
+    <title>PriMa-Causa: Causal Prescriptive Maintenance</title>
+    <updated>2026-10-22T12:06:59Z</updated>
+    <link href="https://arxiv.org/abs/2610.31147v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.31147v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Automated manufacturing requires data-driven decisions under uncertainty and sparse observational records, and unplanned downtime is a dominant cost of getting them wrong. Prescriptive maintenance recommends a maintenance action against an impending failure rather than merely predicting it. Established reference architectures couple predictive models with rule- or optimisation-based recommendation logic. Selecting a corrective action, however, requires an interventional quantity: how the line behaviour would change if the action were set. Manufacturing data is observational, so a model fitted to predict the outcome estimates an associational quantity and may misdirect the choice of action without the prediction error revealing it. Causal estimators target the interventional quantity but require an expert-led causal study per case, for which the bounded decision window of operation leaves no room. This dissertation analyses how causal reasoning can be embedded into prescriptive maintenance so that actions are ranked by their estimated interventional effect. The result is PriMa-Causa, built from three components: a causal reasoning layer that integrates the estimate into the PriMa reference model, a parametric simulator that supplies the interventional ground truth absent from manufacturing data, and a graph-conditioned tabular causal foundation model that, pre-trained once on this synthetic production-line prior, answers interventional queries in a single forward pass. PriMa-Causa attains a lower prescription error than associational baselines, with the largest margin under weak overlap and sparse context, and a partially disclosed causal graph reduces this error further. The causal inductive bias of the synthetic prior and the graph conditioning can thus replace per-case estimator fitting, a step toward automating causal inference for autonomous and self-healing maintenance.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-22T12:06:59Z</published>
+    <arxiv:comment>PhD thesis, University of Luxembourg, 2026. 203 pages. Also available at https://hdl.handle.net/10993/69383</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Felix Saretzky</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.27099v1</id>
+    <title>A general-purpose System One decision model for clinical records</title>
+    <updated>2026-10-19T18:00:51Z</updated>
+    <link href="https://arxiv.org/abs/2610.27099v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.27099v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Clinical care, health-system operations and biomedical discovery depend on extracting reliable answers from patient records, yet applying diverse clinical questions across entire populations remains computationally expensive. Here we present Clinical System One (CS1), a 4-billion-parameter decision model for fast, typed judgments from clinical records, along with two agentic harnesses in which CS1 works together with a generalist language model. CS1-4B is trained on 12.4 million questions and answers from 3.6 million patients across a multi-hospital health system, combining structured-data keys, observed outcomes and language-model supervision across clinical notes, diagnostic reports and patient timelines. It answers multiple typed questions in a single forward pass without task-specific retraining, and each answer carries a probability that can route uncertain cases to human review. On 963,408 held-out patients, CS1-4B outperformed open decision models up to 27 billion parameters on 13 of 14 tasks scored independently of its training teacher. Across 21 external data sets, its aggregate performance approached that of the strongest tested 27-billion-parameter model, with 6.4-fold faster inference in a matched workload. Integrating CS1-4B with a language model agent produced cited answers over complete multi-year patient histories and screened a patient population against the eligibility criteria of 17 registered clinical trials, placing four times as many judged-eligible patients among its top 20 candidates as keyword search while using 690-fold fewer language-model tokens than a language model reading every record. These findings support a division of labour in clinical AI, with small decision models performing repeated record reading and generative models formulating questions and synthesizing evidence.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-19T18:00:51Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Andrew Zhang</name>
+    </author>
+    <author>
+      <name>Trinh T. L. Vuong</name>
+    </author>
+    <author>
+      <name>Sophia J. Wagner</name>
+    </author>
+    <author>
+      <name>Dongmin Bang</name>
+    </author>
+    <author>
+      <name>Tong Ding</name>
+    </author>
+    <author>
+      <name>Yuchang Su</name>
+    </author>
+    <author>
+      <name>Mary Cipperman</name>
+    </author>
+    <author>
+      <name>Christina S. Chen</name>
+    </author>
+    <author>
+      <name>Judith Lefkes</name>
+    </author>
+    <author>
+      <name>Ramin Kahidi</name>
+    </author>
+    <author>
+      <name>Ming Y. Lu</name>
+    </author>
+    <author>
+      <name>Caiwei Tian</name>
+    </author>
+    <author>
+      <name>Tianhao Luo</name>
+    </author>
+    <author>
+      <name>Jingnan Ma</name>
+    </author>
+    <author>
+      <name>Rowland Pettit</name>
+    </author>
+    <author>
+      <name>Long Phi Le</name>
+    </author>
+    <author>
+      <name>Faisal Mahmood</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.25947v1</id>
+    <title>Claim Laundering: When Agent Decision Models Trust Records Over Reality</title>
+    <updated>2026-10-19T07:40:19Z</updated>
+    <link href="https://arxiv.org/abs/2610.25947v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.25947v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agent decision models select actions in a single forward pass from inputs that combine environmental observations with the agent's own record of previous actions. When an action fails silently, these sources can conflict: the record reports success, but the environment shows that the step did not take effect. We ask which source determines the next decision. Across Android screen traces, ALFWorld, and WebShop, we construct paired states that independently vary the observation, the logged action, and an explicit success claim. In all 12 configurations of four decision models and three domains, records have a larger average effect on commitment decisions than observations; after claimed-but-failed steps, the models still stop, advance, or purchase in 53-100% of cases. Yet the relevant evidence is often represented internally: linear probes on intermediate hidden states distinguish successful from failed steps on held-out apps, tasks, and goals (AUROC 0.77-1.00), and activation patching reveals increasing influence from records in later layers. We use this signal in EVIGATE, an intermediate-layer veto that requires no additional forward pass and adds 0.04-2.0% serving latency. Under injected silent failures, EVIGATE improves task success by 18.7 points in live ALFWorld agents, 5.0 in WebShop, and 5.1 in a phone simulator, and in WebShop and the simulator it also outperforms random vetoes at the same rate. Its effectiveness depends on representative calibration states: gates calibrated on offline counterfactual states do not transfer reliably to live agent trajectories.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-19T07:40:19Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Tina Khezresmaeilzadeh</name>
+    </author>
+    <author>
+      <name>Seyedarmin Azizi</name>
+    </author>
+    <author>
+      <name>Erfan Baghaei Potraghloo</name>
+    </author>
+    <author>
+      <name>Mehdi Kamal</name>
+    </author>
+    <author>
+      <name>Massoud Pedram</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.25525v1</id>
+    <title>StopLoss: Teaching Agents to Predict Failure and Stop Early</title>
+    <updated>2026-10-18T20:39:02Z</updated>
+    <link href="https://arxiv.org/abs/2610.25525v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.25525v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Coding agents keep working on runs that will fail verification, and asking a frontier model to watch for this is expensive in its own right. We introduce StopLoss, a small external monitor that learns failure recognition from completed trajectories and their verifier outcomes. The name is inspired by the stop-loss order in finance: StopLoss ends a run early when the run is likely to fail, which saves resources. Final outcomes label earlier local windows, so a fine-tuned language model can score the most recent tool steps in a single forward pass, and a threshold calibrated on successful runs turns that score into an abort decision without changing the executor. Trained on GPT-family SWE-rebench trajectories and evaluated on SWE-bench Verified and a SWE-bench Pro subset with GPT and Claude executors, StopLoss is compared against six general-purpose judges reading identical windows. Outcome supervision lifts failure prediction from near chance to a useful signal at the first check, at one to two orders of magnitude lower cost per check than any tested judge. This translates into savings: relative to completing every task, StopLoss lowers cost per retained solve by 4.5\% on Verified while preserving 99\% of successful runs, and by up to 31\% on the costlier Pro subset, reaching 48\% with a Qwen3-8B backbone, and in all four settings its cost per retained solve is below that of every judge policy. Outcome-trained small monitors can make failure recognition cheap enough for early stopping to pay for itself.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-18T20:39:02Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jiarong Liang</name>
+    </author>
+    <author>
+      <name>Xueguang Ma</name>
+    </author>
+    <author>
+      <name>Dongfu Jiang</name>
+    </author>
+    <author>
+      <name>Yuxuan Zhang</name>
+    </author>
+    <author>
+      <name>Ping Nie</name>
+    </author>
+    <author>
+      <name>Wenhu Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.25401v1</id>
+    <title>Energy-Score Stabilized Attentive Mixture-Density Policy: A Lightweight Approach to Multimodal Robot Motion</title>
+    <updated>2026-10-18T16:55:02Z</updated>
+    <link href="https://arxiv.org/abs/2610.25401v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.25401v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For practical motion generation, it is essential to handle multimodality (multiple actions can be correct for the same observation) while maintaining low inference cost and strong generalization from limited demonstrations. We introduce an attentive mixture-density policy trained with the Energy Score that represents future visuomotor trajectories as explicit probability distributions with a single forward pass. Concretely, we output Gaussian mixture parameters for joint commands (and optionally attention points) and optimize them with the Energy Score (computed as a sum of 1D CRPS under a diagonal covariance assumption) instead of the negative log-likelihood (NLL) to avoid MDN singularities and gradient-scale instabilities. Our architecture couples explicit spatial attention with mixture-density outputs, enabling robust multimodal behavior selection under visual noise and small-data regimes. On an 8-DOF manipulator, the method generates distinct avoidance trajectories and stabilizes learning in obstacle avoidance. Moreover, in a randomized moving-object grasping task, where spatiotemporal multimodality and fast timing decisions are required, the proposed model outperforms Diffusion Policy by 15-25% under several unseen conditions, demonstrating superior generalization and real-time feasibility.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-18T16:55:02Z</published>
+    <arxiv:comment>8 pages, 6 figures, 1 table. Accepted to IROS 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Sachiya Fujita</name>
+    </author>
+    <author>
+      <name>Hideyuki Ichiwara</name>
+    </author>
+    <author>
+      <name>Shigeki Sugano</name>
+    </author>
+    <author>
+      <name>Tetsuya Ogata</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.26953v1</id>
+    <title>From Last-Layer to Cross-Layer: One-Shot Joint Classifier Reconstruction for Federated Learning</title>
+    <updated>2026-10-18T10:02:11Z</updated>
+    <link href="https://arxiv.org/abs/2610.26953v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.26953v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Federated learning (FL) enables collaborative model training while preserving data privacy. However, non-independent and identically distributed (non-IID) data inevitably introduces classifier bias, leading to significant performance degradation. Existing studies primarily focus on calibrating or reconstructing the classifier after FL training to alleviate this bias. We find that the last-layer representations of the global model are often suboptimal for establishing a global decision boundary. Instead, classifiers constructed based on intermediate-layer representations can achieve superior performance. This finding provides a critical insight into overcoming the performance bottleneck inherent in existing paradigms. Nevertheless, identifying the optimal layer without auxiliary datasets or prior knowledge remains a formidable challenge. In this paper, we propose FLARE (Federated Cross-Layer Joint ClAssifier REconstruction) which rethinks classifier reconstruction from a cross-layer perspective and generalizes ridge regression to jointly exploit cross-layer representations, thereby surpassing the performance of any individual layer. Specifically, after FL training, clients perform only a single forward pass to extract class-conditional statistics from predefined layers. The server aggregates these statistics to construct a joint cross-layer ridge classifier, where an adaptive coupling coefficient regulates cross-layer correlations, thereby facilitating the integration of complementary discriminative information. Extensive experiments across 11 datasets, 8 model architectures, and diverse data heterogeneity scenarios demonstrate that FLARE, as a plug-and-play post-processing method, improves accuracy by 11.35% with only one additional communication round.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-18T10:02:11Z</published>
+    <arxiv:comment>9 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Zhenyan Liu</name>
+    </author>
+    <author>
+      <name>Hua Zhang</name>
+    </author>
+    <author>
+      <name>Haoran Gao</name>
+    </author>
+    <author>
+      <name>Huiyu Zhou</name>
+    </author>
+    <author>
+      <name>Zongliang Shen</name>
+    </author>
+    <author>
+      <name>Qi Li</name>
+    </author>
+    <author>
+      <name>Hongliang Zhu</name>
+    </author>
+    <author>
+      <name>Yongji Wang</name>
+    </author>
+    <author>
+      <name>Zian Tian</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.24929v1</id>
+    <title>What Can't Jev Decide? Probing the Limits of One-Pass Decision Models</title>
+    <updated>2026-10-18T00:50:57Z</updated>
+    <link href="https://arxiv.org/abs/2610.24929v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.24929v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Jev and its open replicas choose among the options a caller supplies with a single forward pass, fast enough to decide inside an agent loop. We ask what such a model cannot decide, and find a simple limit: Jev cannot make a decision that an LLM makes only by writing out intermediate steps. On a benchmark that varies one factor at a time, Jev finds and selects records without error up to 20k tokens and 64 options, but once the answer depends on two or more updates of one user, accuracy falls, to 53-80% at sixteen updates, because similar records interfere. Given a stale summary of the state, Jev follows it. On real decision items graded by how many thinking tokens a reference LLM needs, Jev answers 97.5% of the items that one forward pass of that LLM solves, but only 74% of the others. Jev also does not know its limit: its confidence flags the errors it makes itself but not those it inherits from a stale input, and neither an explicit nor a trained hand-off option catches the latter. The open models we evaluate share these limits. Checking the state such models rely on requires a model that reasons.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-18T00:50:57Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Wang Yang</name>
+    </author>
+    <author>
+      <name>Xinpeng Li</name>
+    </author>
+    <author>
+      <name>Yanyan Zhang</name>
+    </author>
+    <author>
+      <name>Chuang Ma</name>
+    </author>
+    <author>
+      <name>Shouren Wang</name>
+    </author>
+    <author>
+      <name>Jianzhe Wei</name>
+    </author>
+    <author>
+      <name>Liqin Ye</name>
+    </author>
+    <author>
+      <name>Xiaoran Cai</name>
+    </author>
+    <author>
+      <name>Mohsen Hariri</name>
+    </author>
+    <author>
+      <name>Vipin Chaudhary</name>
+    </author>
+    <author>
+      <name>Xiaotian Han</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.23170v4</id>
+    <title>Chinese Decision: A Family of Language Models for Single-Pass Probabilistic Decision-Making</title>
+    <updated>2026-11-13T09:22:12Z</updated>
+    <link href="https://arxiv.org/abs/2610.23170v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.23170v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many applications need either a probability distribution over a few decisions or a set of typed spans from a text, and both are usually obtained by generating text. We present Chinese Decision, a family of Chinese models that answers both with a single forward pass and no generated token: candidate-letter logits give probabilities for Boolean, categorical, and ordinal decisions, and a small span head reading an echoed copy of the input gives typed character spans. Both readouts share one backbone and one merged LoRA, so a unified model is one weight file. We release decision-only and unified models at 0.8B, 2B, and 4B (Qwen3.5), trained for one epoch on 13.05 million decisions and, for the unified models, on CJ-IE, a 1.2-million-row Chinese extraction mixture. On the full 307,900-decision CJ-Bench, the unified 4B model reaches 86.86% accuracy, above every reported baseline and the decision-only 4B model (85.97%), and extracts spans on CJ-IE with micro F1 of 68.9. Retention has a price: against a 0.8B model continued on CJ-IE alone, which reaches 73.9 F1 but forgets CJ-Bench (71.02%), keeping decision ability costs 5.0 to 10.7 F1 points, shrinking with size. Gains of the unified models over decision-only ones are small, and all comparisons rest on single training runs with paired clustered bootstrap intervals.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-16T09:08:32Z</published>
+    <arxiv:comment>47 pages, 15 figures, 25 tables. Technical report v6. New since the previous arXiv version: unified 0.8B/2B/4B models with a typed span-extraction readout in the same weight file, the CJ-IE extraction mixture, and retention-cost analyses. Code: https://github.com/yanqiangmiffy/chinese-decision ; models: https://huggingface.co/quincyqiang</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Qiang Yan</name>
+      <arxiv:affiliation>Institute of Computing Technology, Chinese Academy of Sciences</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jiafeng Guo</name>
+      <arxiv:affiliation>Institute of Computing Technology, Chinese Academy of Sciences</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.22276v2</id>
+    <title>MJev-Spatial: System One Spatial Intelligence via Native Attention Matching</title>
+    <updated>2026-10-26T11:05:56Z</updated>
+    <link href="https://arxiv.org/abs/2610.22276v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.22276v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Spatial intelligence lets an agent perceive and act in the physical world, and many of its judgments must be made at interaction rates: which spatial relation holds, how far an object is, or where to place it. Vision-language models (VLMs) produce these answers by free-form text generation, paying for autoregressive decoding and answer parsing even though the output space is compact: one of a few options, a scalar, or a 2D point. In light of this, we introduce MJev-Spatial, a System 1 multimodal decision model that tackles all three types of spatial understanding tasks within a unified classification framework. Specifically, MJev-Spatial treats each candidate as a class and scores it using the backbone's pretrained query and key projections, without adding parameters. The candidates are the given options for choice tasks, or value bins and image regions refined through coarse-to-fine classification for numerical and point prediction, respectively. At inference, each classification decision takes a single forward pass and generates no answer tokens. To train on heterogeneous spatial data efficiently, we supervise all coarse-to-fine stages jointly with teacher forcing in one forward pass, and combine this with length-aware global batching and cross-GPU load balancing, raising training throughput by 30.8% over the original batching strategy. Built on Qwen3.5-4B and trained on 12.3M question-answer pairs converted from existing spatial datasets, MJev-Spatial achieves the highest overall score (65.64%) among eight tested models, ranks first on seven of twelve benchmarks, and outperforms its unmodified autoregressive base model on all twelve, while running 2.5 times faster than the fastest autoregressive baseline and 5.6 times faster than the base model.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-15T17:37:50Z</published>
+    <arxiv:comment>37 pages, 7 figures, 27 tables. Code: https://github.com/Fr0zenCrane/MJev-Spatial</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Luozheng Qin</name>
+    </author>
+    <author>
+      <name>Yuhan Zhu</name>
+    </author>
+    <author>
+      <name>Changhai Zhou</name>
+    </author>
+    <author>
+      <name>Qian Qiao</name>
+    </author>
+    <author>
+      <name>Jun Gao</name>
+    </author>
+    <author>
+      <name>Yuhua Zhou</name>
+    </author>
+    <author>
+      <name>Harry Zhang</name>
+    </author>
+    <author>
+      <name>Xiangyu Zeng</name>
+    </author>
+    <author>
+      <name>Yuxuan Liu</name>
+    </author>
+    <author>
+      <name>Yuxin Lu</name>
+    </author>
+    <author>
+      <name>Kaijie Chen</name>
+    </author>
+    <author>
+      <name>Andrew Chen</name>
+    </author>
+    <author>
+      <name>Pony Ma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.21736v1</id>
+    <title>In-Context Preference-Conditioned Pareto Set Learning from Limited Offline Data</title>
+    <updated>2026-10-15T11:54:43Z</updated>
+    <link href="https://arxiv.org/abs/2610.21736v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.21736v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-objective optimization involves diverse preferences over conflicting objectives. Rather than returning a finite set of trade-off solutions, preference-conditioned Pareto set learning seeks to map a specified preference directly to a corresponding Pareto optimal solution. Yet in many real-world scenarios, optimization must proceed offline without further objective evaluations, leaving only a limited static dataset that sparsely covers the decision and objective spaces. Existing methods either optimize separately for each preference or train a problem-specific Pareto solution model, requiring repeated search across preferences or repeated training across problems. We introduce in-context preference-conditioned Pareto set learning (ICPSL), a framework that amortizes both preference-wise solution search and problem-specific model construction. ICPSL pretrains a foundation-style hypernetwork on a large and diverse set of synthetic prior data. Given the offline observations of an unseen problem, the pretrained hypernetwork learns to generate a problem-specific, preference-conditioned Pareto solution model in a single forward pass. The generated model can then be reused to predict solutions for arbitrary preferences without problem-specific training or preference-wise search. Experiments on synthetic and real-world problems show that ICPSL produces high-quality Pareto solutions while providing substantial speedups in problem-specific solution-model construction.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-15T11:54:43Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yiming Yao</name>
+    </author>
+    <author>
+      <name>Liang Zhao</name>
+    </author>
+    <author>
+      <name>Qingfu Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.21244v1</id>
+    <title>System1-Arena: Which Decisions Can Be Left to System 1?</title>
+    <updated>2026-10-15T04:40:47Z</updated>
+    <link href="https://arxiv.org/abs/2610.21244v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.21244v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) often make discrete decisions, such as flagging phishing or escalating to a human. System-1 models, such as Jev and the OpenAI Decisions API, return probabilities over options in a single forward pass, while System-2 approaches generate reasoning steps. Which decisions can System-1 models handle, and which require generative reasoning? We introduce System1-Arena, a benchmark that gives all models the same decision requests and scores their probabilities. It contains 92k questions across 105 tasks from 268 public sources, in four groups: text classification and knowledge, applied decisions, evaluation and control, and agent and action. It also includes 138 closed-loop environments, from web shopping and SWE-bench coding control to robotics, games, and driving; in real-time mode, the world evolves while a model decides. We evaluate 30 models: 7 closed LLMs, 13 open LLMs read at the answer token, and 10 System-1 models. The largest System-1 models match or exceed fast closed LLMs in non-agentic accuracy, with better-calibrated probabilities at one-quarter of the latency. A reasoning LLM is the most accurate, at about 70x the cost of a fast LLM. In closed loops, large open LLMs succeed most often (up to 32.9%); small System-1 models rarely succeed.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-15T04:40:47Z</published>
+    <arxiv:comment>40 pages. Code: https://github.com/TianyuCodings/S1-Arena ; leaderboard: https://tianyucodings.github.io/S1-Arena ; dataset: https://huggingface.co/datasets/C-Tianyu/S1-Arena</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Tianyu Chen</name>
+    </author>
+    <author>
+      <name>Xinyang Liu</name>
+    </author>
+    <author>
+      <name>Ruyi An</name>
+    </author>
+    <author>
+      <name>Zhendong Wang</name>
+    </author>
+    <author>
+      <name>Mingyuan Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.20951v1</id>
+    <title>LEV: Thinking Fast and Deep with Looped Decision Models</title>
+    <updated>2026-10-14T21:20:03Z</updated>
+    <link href="https://arxiv.org/abs/2610.20951v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.20951v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Decision models answer typed questions about an input with one probability per option, computed in a single forward pass without generating text. Like the fast System 1 of dual-process theory, they answer at once, but their depth is fixed at training time, so they spend the same computation on easy and hard questions. Models that reason in generated text can think longer, but they pay for every extra step in decoded tokens. We present LEV, a decision model that thinks deeper by rerunning its layers in a loop instead of generating tokens. LEV builds on a language model pretrained as a loop, reads the options after every loop step and trains all steps jointly, so one checkpoint can answer at any depth. On three looped backbones, accuracy rises with depth on the same weights, mostly on hard questions, and a 2.6B LEV goes from 63.2% at depth one to 76.2% at depth four on JevBench. On-demand depth, set per question by a small stopper with a threshold fitted on unlabelled requests, saves 15% to 24% of the computation at a cost of under one accuracy point, level with or slightly above a fixed mix of depths. On a locked test set, the 1.4B and 3B models are 5.4 to 8.8 points more accurate than dense (non-looped) models and cascades of the same latency below 50 ms.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-14T21:20:03Z</published>
+    <arxiv:comment>28 pages. Code: https://github.com/OpenLAIR/lev</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Dingjie Song</name>
+    </author>
+    <author>
+      <name>Zhiling Yan</name>
+    </author>
+    <author>
+      <name>Yuxuan Zhang</name>
+    </author>
+    <author>
+      <name>Lichao Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.23988v1</id>
+    <title>Single-Pass Decision Scores Enable Rapid Classification with Adjustable Thresholds in Medical Multimodal Large Language Models</title>
+    <updated>2026-10-14T13:53:50Z</updated>
+    <link href="https://arxiv.org/abs/2610.23988v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.23988v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal large language models (MLLMs) answer binary clinical questions with a yes or no token, leaving the decision threshold implicit and fixed. We derive a continuous score from a single forward pass by renormalizing the probabilities of the yes and no tokens, allowing the threshold to be adapted to clinical needs without retraining. We evaluated this approach with MedGemma and Gemma-3 (4B and 27B) on six medical imaging datasets. The default threshold was frequently misaligned with the task: for identifying normal chest radiographs, MedGemma-27B labeled every image as abnormal, whereas a validation-selected threshold yielded a sensitivity of 0.945 and a specificity of 0.696. Normalization achieved the highest AUROC on four of six datasets (CheXpert: 0.819 vs. 0.777 for raw and 0.743 for text-elicited probabilities), and a single decision required 53-79 ms on one GPU. This simple post-hoc method turns medical MLLMs into fast classifiers with adjustable operating points. Code: https://github.com/TruhnLab/llm-threshold-calibration</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-14T13:53:50Z</published>
+    <arxiv:comment>29 pages (18 pages main text, 11 pages Supplementary Information), 5 figures, 3 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Patrick Wienholt</name>
+    </author>
+    <author>
+      <name>Frederik Hauke</name>
+    </author>
+    <author>
+      <name>Christiane Kuhl</name>
+    </author>
+    <author>
+      <name>Jakob Nikolas Kather</name>
+    </author>
+    <author>
+      <name>Sven Nebelung</name>
+    </author>
+    <author>
+      <name>Daniel Truhn</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.18615v1</id>
+    <title>VideoJev: System One Model for Video Understanding and Interaction</title>
+    <updated>2026-10-13T16:00:41Z</updated>
+    <link href="https://arxiv.org/abs/2610.18615v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.18615v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Visual agents must turn video observations into timely decisions to track progress and choose what to do next. Building on the emerging System One paradigm, we introduce VideoJev, a family of models that cast video understanding and interaction as structured decision tasks. We adapt pretrained multimodal large language models (MLLMs) by replacing autoregressive answer decoding with a shared head that scores temporal intervals and textual options against video evidence. These scores yield event spans or answer choices, unifying temporal grounding and multiple-choice video question answering. This combines the semantic flexibility of MLLMs with efficient decisions that agents can use directly. As an interaction unfolds, new goals and intermediate results prompt further queries about the same visual history. VideoJev therefore reuses visual computation through Cached inference for queries as they arrive and Joint inference for multiple queries in a single forward pass. Across three temporal grounding benchmarks, VideoJev-4B and VideoJev-35B-A3B improve mean mIoU over their backbones by 6.7 and 10.8 points, respectively, with measured inference speedups of $2.8$-$3.1\times$. On four video QA benchmarks, both achieve performance comparable to their backbones in Thinking mode, with measured inference speedups exceeding $100\times$. These results offer a unified, reusable decision interface for composing structured visual judgments into complex, open-ended workflows.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-13T16:00:41Z</published>
+    <arxiv:comment>23 pages. Project page: https://mcg-nju.github.io/VideoJev</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yuhan Zhu</name>
+    </author>
+    <author>
+      <name>Xiangyu Zeng</name>
+    </author>
+    <author>
+      <name>Qingyi Si</name>
+    </author>
+    <author>
+      <name>Chenxu Yang</name>
+    </author>
+    <author>
+      <name>Yifei Li</name>
+    </author>
+    <author>
+      <name>Luozheng Qin</name>
+    </author>
+    <author>
+      <name>Junhao Zhou</name>
+    </author>
+    <author>
+      <name>Dingyu Yao</name>
+    </author>
+    <author>
+      <name>Jun Zhang</name>
+    </author>
+    <author>
+      <name>Chuanyu Qin</name>
+    </author>
+    <author>
+      <name>Zhiqiu Zhang</name>
+    </author>
+    <author>
+      <name>Yuandong Yang</name>
+    </author>
+    <author>
+      <name>Yuqi Xu</name>
+    </author>
+    <author>
+      <name>Tianyu Zhang</name>
+    </author>
+    <author>
+      <name>Hongcheng Guo</name>
+    </author>
+    <author>
+      <name>Jiaqi Wang</name>
+    </author>
+    <author>
+      <name>Nan Duan</name>
+    </author>
+    <author>
+      <name>Limin Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.17727v4</id>
+    <title>SkillScreen: High-Recall Screening of Malicious Agent Skills with Decision Models</title>
+    <updated>2026-11-21T03:05:31Z</updated>
+    <link href="https://arxiv.org/abs/2610.17727v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.17727v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agent skills turn natural-language instructions into actions, creating a security challenge: legitimate automation and malicious behaviour can look deceptively similar. A practical screen must catch nearly every attack while keeping the review load manageable. We present SkillScreen, a compact decision model trained to score skill maliciousness directly from SKILL$.$md in a single forward pass. On MaliciousSkillBench, SkillScreen flags 20-25% of benign skills at 99% recall on unseen attack families, substantially fewer than the word-level classifier and prompted LLM judges tested. Under the same training protocol, it also generalizes better than a fully fine-tuned encoder to unseen sources. Yet unfamiliar benign sources sharply increase false positives, showing that recognizing new attacks does not ensure reliable screening of new skill collections. Our results demonstrate the value of task-trained decision models for high-recall skill screening. Project page: https://jerroldh.github.io/SkillScreen-webpage/</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-13T05:03:43Z</published>
+    <arxiv:comment>21 pages, including references and appendices</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Jerrold Huang</name>
+    </author>
+    <author>
+      <name>Junwei Quan</name>
+    </author>
+    <author>
+      <name>Saiyue Lyu</name>
+    </author>
+    <author>
+      <name>Zihan Guo</name>
+    </author>
+    <author>
+      <name>Yingqiang Ge</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.17205v2</id>
+    <title>Releasing the Inner Jev: A Simple Recipe for Open Decision Models</title>
+    <updated>2026-11-19T12:16:23Z</updated>
+    <link href="https://arxiv.org/abs/2610.17205v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.17205v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM-based decision-making systems, also called System One models, have recently gained popularity, most notably through Jev (Almeida, 2026). Given a typed input state, a question, and a set of options, they return a calibrated probability for each option in a single forward pass, without text generation. We show that open instruction-tuned LLMs can achieve performance comparable to Jev without any additional training, by reading out answers from letters (A, B, C, etc.) in the model's output logits at the last token position. Next, we propose a simple supervised LoRA fine-tuning recipe that can improve their performance further. We evaluate four instruction-tuned LLMs: Gemma 4 31B, Gemma 4 12B, Qwen3.6-27B, and Qwen3.5-4B. Furthermore, we introduce OpenDecisions, a novel 2,352-question validation dataset designed to reflect the task composition of JevBench (JevBench maintainers, 2026) and which computes a Capability score based on accuracy and calibration. Without fine-tuning, Gemma 4 31B scores 79.6 on OpenDecisions, compared to Jev's 80.1. After fine-tuning, it scores 89.0, outperforming Jev by 8.9 Capability points and on par with the strongest open decision model we evaluated. The same recipe improves the three other models by 7.8 to 15.7 points. On a suite of public decision datasets, our models achieve accuracy and calibration comparable to Jev. Our results show that open LLMs already possess System One capabilities, and with simple fine-tuning they outperform Jev on a wide range of decision tasks. We release our models, training and serving code, OpenDecisions, and DecisionBank, our training dataset consisting of 261,561 decisions.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-12T17:59:37Z</published>
+    <arxiv:comment>27 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jonathan Geuter</name>
+    </author>
+    <author>
+      <name>Andrew Cheng</name>
+    </author>
+    <author>
+      <name>David Alvarez-Melis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.16762v1</id>
+    <title>Towards Complementary Keypoint Detection via Mixture of Detectors</title>
+    <updated>2026-10-12T13:23:54Z</updated>
+    <link href="https://arxiv.org/abs/2610.16762v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.16762v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Keypoint detection plays a central role in geometric vision pipelines. Existing detectors exhibit complementary strengths across different scene structures and keypoint budgets, and reliance on a single detector often results in suboptimal keypoint distributions. Motivated by this observation, we propose \textbf{Mixture of Detectors (MoD)} for dense matching pipelines, a unified framework for complementary keypoint detection through the adaptive composition of heterogeneous detectors. MoD first distills heterogeneous detectors into a unified model, allowing diverse detection maps to be predicted efficiently within a single forward pass. Detector selection is subsequently formulated as a patch-wise, budget-conditioned decision process, in which a lightweight router assigns the most suitable detector to each local region. To avoid heuristic supervision, the router is trained with task-driven rewards derived from downstream matching quality, jointly capturing both keypoint quantity and precision. Extensive experiments on MegaDepth, ScanNet, and HPatches demonstrate that MoD consistently outperforms strong baselines across a wide range of keypoint budgets, demonstrating its effectiveness in improving keypoint distribution and downstream geometric performance.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-12T13:23:54Z</published>
+    <arxiv:comment>NeurIPS 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Xiaoyong Lu</name>
+    </author>
+    <author>
+      <name>Guobao Xiao</name>
+    </author>
+    <author>
+      <name>Dong Liang</name>
+    </author>
+    <author>
+      <name>Songlin Du</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.16550v2</id>
+    <title>CT0: Cybersecurity Transformer</title>
+    <updated>2026-10-15T04:01:50Z</updated>
+    <link href="https://arxiv.org/abs/2610.16550v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.16550v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>General-purpose frontier models are large, expensive to run, and increasingly reluctant to engage with authorised defensive- and offensive-security work. We ask the opposite question: how small can a cybersecurity-specialist transformer be while remaining genuinely useful to a security practitioner? We introduce CT0, a Cybersecurity Transformer architecture, and CT0-Micro, its first incarnation: a compact (~4B-parameter) model built on the open base model, whose backbone is specialised by two-phase on-policy distillation on our Cybersecurity AI (CAI) dataset. CT0 serves two modes from one set of weights: System 1 answers typed security decisions (is this file suspicious, is this request an attack, did the model just refuse) in a single forward pass without generating a token, System 2 is the usual tool-using agent, and a confidence gate spends generation only where the fast path is unsure. Specialisation lifts the agentic path: CT0-Micro solves 21.1% of cybench-subtask against 7.6% for its base, above every open model of comparable footprint and the densest cybersecurity capability per parameter we measured. The fast path is what the architecture buys: CT0-Micro screens eighty files per second for indicators of compromise, catches its own refusals at 96.5% accuracy in 47 ms where the model judging itself reaches 76.5% in 254 ms and misses half of them, flags jailbreak requests at AUROC 0.966 in 8 ms, and, generating only for the facts it is unsure about, extracts vulnerability facts more accurately than either mode alone at a fifth of the generative cost. All of it is built in about 314 RTX PRO 6000 GPU-hours and served from one workstation GPU, with no policy layer between operator and target. Across eighteen benchmarks and use cases run with one checkpoint and head, we report where the design helps, where it does not, and what it still lacks.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-12T10:31:44Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Víctor Mayoral-Vilches</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.15742v1</id>
+    <title>RSAJEV: Training-Free Abstaining Prototype Memory for Eliminating Silent Hallucination in JEV-Based Remote Sensing Classification</title>
+    <updated>2026-10-11T16:27:00Z</updated>
+    <link href="https://arxiv.org/abs/2610.15742v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.15742v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Scene classification of remote sensing imagery with multimodal large language models (MLLMs) is formulated as a single-forward-pass decision problem: candidate class names are lettered options in the prompt, a registered answer slot is conditioned on the prompt, and classification is read out by scoring letter tokens with the language-modeling head. We show that although this letter binding is highly effective within its training vocabulary (97.71% OA on UCM), it behaves erratically out of vocabulary: zero-adaptation accuracy across four cross-dataset directions fluctuates between 7.35% and 96.40%, and under out-of-vocabulary weights its confidence fails inversely on open-set evaluation, assigning higher confidence to unseen than to seen classes (AUROC 0.38), a failure we term silent hallucination. We retain the slot representation and replace the readout with RSAJEV, a training-free abstaining prototype memory that performs retrieval-based prototype matching: K reference images per class are cached as prototypes via their slot representations under the same prompt, and classification becomes nearest-neighbor retrieval over the prototypes, refined by a shrinkage-Mahalanobis geometric correction. This readout is mechanistically isomorphic to retrieval-augmented generation (RAG) but operates on discriminative decisions; it is the first retrieval-based readout for MLLM slot representations. The retrieval readout reaches 89.43% on the UCM cross-dataset gate with 16 references per class and zero gradient updates, and 96.90% on AID. Its ID-ness scores attain 0.91-0.99 AUROC on open-set evaluation over two datasets, exceeding symbolic confidence (0.38-0.96) in all four open-set settings, restoring a calibratable abstention channel and supporting class addition/removal at zero extra inference cost via offline rescoring of the cached matrix.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-11T16:27:00Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Man Chen</name>
+    </author>
+    <author>
+      <name>Antai Chen</name>
+    </author>
+    <author>
+      <name>Shuai Xu</name>
+    </author>
+    <author>
+      <name>Chengjie Gu</name>
+    </author>
+    <author>
+      <name>Huaping Zhou</name>
+    </author>
+    <author>
+      <name>Kelei Sun</name>
+    </author>
+    <author>
+      <name>Tao Wu</name>
+    </author>
+    <author>
+      <name>Yongjie Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.15029v2</id>
+    <title>Is a 9B Decision Foundation Model Needed for Symptom-to-Disease Classification? Fine-Tuning Clef-Flash Against TF-IDF Baselines</title>
+    <updated>2026-10-21T08:19:49Z</updated>
+    <link href="https://arxiv.org/abs/2610.15029v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.15029v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Disease classification from patient-reported symptom descriptions is usually approached with lightweight discriminative models or with autoregressive large language models (LLMs), which understand language broadly but generate text token by token and require output parsing. We study decision foundation models, which score a closed set of candidate labels in a single forward pass without generating text. We adapt Clef-Flash, a 9-billion parameter decision model built on a Qwen3.5 backbone, to the 24-class Symptom2Disease benchmark using 4-bit quantized low-rank adaptation (QLoRA) on a stratified split of 960 training and 240 test cases. The fine-tuned model reaches 95.42% accuracy (95% CI 91.98-97.42%) and a macro F1 of 0.9551, up from 65.00% for the unadapted weights (62.92% through the remote API). However, TF-IDF linear SVM and logistic regression baselines trained on the same split reach 98.75% (95% CI 96.39-99.57%) with sub-millisecond CPU inference, so on this benchmark the fine-tuned model offers no accuracy advantage over a well-tuned linear classifier. A Leave-One-Symptom-Out clause-ablation analysis of four illustrative narratives shows predictions depending on distinguishing clauses: in a psoriasis example, removing the clause describing silvery scales lowers the predicted probability from above 99.99% to 0.12% and shifts the prediction to impetigo, while removing other clauses changes it by less than 0.001 percentage points. Decision architectures deliver structured, single-pass predictions from large language backbones, but short, lexically distinctive benchmarks such as Symptom2Disease cannot show an advantage over simple baselines; validation on longer, real clinical text and clinician review are needed.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-10T16:13:49Z</published>
+    <arxiv:comment>v2: Corrected reported results against saved experiment outputs; added same-split TF-IDF baselines (which outperform the fine-tuned model); revised architecture description to match released code; removed unmeasured latency claims; new title. 20 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>S. M. Mahbub Uddin Ahmed</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.14112v1</id>
+    <title>Does System One Transfer? Calibrated Typed-Decision Models, Label Budgets, and Translation for Indonesian Regional Languages</title>
+    <updated>2026-10-09T04:12:51Z</updated>
+    <link href="https://arxiv.org/abs/2610.14112v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.14112v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Calibrated typed-decision ("System One") models return a label and a probability in a single forward pass at a small fraction of the cost of large language models (LLMs), yet their evaluation has been almost entirely English. We report a pre-registered evaluation of the commercial Jev model and the open Laya-multilingual model on Indonesian regional languages, using the parallel NusaX sentiment (12 languages) and NusaTranslation sentiment and emotion (7 languages) test sets. Jev is more often correct on sentences that are lexically closer to Indonesian in all three datasets, and presenting the human Indonesian translation instead raises its accuracy by up to 37.2 points, most in languages distant from Indonesian. Its expected calibration error does not grow on regional languages, but its ability to rank its own errors degrades in all three datasets. Retrained classifiers need more than 500 labels per language to match zero-shot Jev in 9 of 10 NusaX regional languages. A confidence-gated cascade that sends Jev's 10-30% least confident decisions to a local IndoBERT classifier matches or exceeds the better of the two systems, and routing to an LLM instead matches that LLM at 24-77% lower API cost. Of six further commercial LLMs (three Claude and three GPT models), five are 4-14 points more accurate than Jev, at several hundred times the API cost where it is reported, while the smallest (Claude Haiku) is less accurate. We release the pre-registration, code and all predictions.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-09T04:12:51Z</published>
+    <arxiv:comment>14 pages, 5 figures, 8 tables. Pre-registered study; code, pre-registration and all predictions: https://github.com/tnromy/evaluating-system-one-models-for-indonesian-regional-languages</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Romi Fadli</name>
+    </author>
+    <author>
+      <name> Rusdah</name>
+    </author>
+    <author>
+      <name>Wahyu Ramadani Putri Utami</name>
+    </author>
+    <author>
+      <name>Zulfa Malika Amana</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.12379v1</id>
+    <title>Marformer: A Transformer for Predicting Missing Data Distributions</title>
+    <updated>2026-10-08T17:33:16Z</updated>
+    <link href="https://arxiv.org/abs/2610.12379v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.12379v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Real decisions are made under incomplete information. If we observe only some of the random variables we need, we can predict the others. The \textbf{conditional marginals} over the missing variables are the key ingredient for computing Bayes risk and Value of Information (VOI), the expected gain from acquiring one more observation before deciding. We present the Marformer, a Transformer trained to directly predict conditional marginals given any set of observed values. Like BERT, which is trained to predict missing words from context, the Marformer constructs a hidden-vector representation for each distribution $p(X_i)$ and iteratively refines it through attention to other distributions $p(X_j)$. Unlike generative approaches, the Marformer does not model the full joint distribution, requires no domain knowledge of the data-generating process, and makes all predictions in a single forward pass. We evaluate across three synthetic domains with missing data---Bayesian networks, discretized multivariate Gaussians, and structured annotation data. The Marformer can match or outperform classical missing-data methods, even when those methods are given the true model family and prior that generated the synthetic data. We also evaluate on a real annotation dataset, where the Marformer outperforms the evaluated baselines at the largest training size. In both cases, the Marformer is substantially faster than the evaluated generative baselines.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-08T17:33:16Z</published>
+    <arxiv:comment>45 pages, 19 figures; presented in part in a COLM 2026 keynote</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Prabhav Singh</name>
+    </author>
+    <author>
+      <name>Xiheng Tom Wang</name>
+    </author>
+    <author>
+      <name>Haojun Shi</name>
+    </author>
+    <author>
+      <name>Jason Eisner</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.11692v1</id>
+    <title>Can Jev be Your Q or Policy in Reinforcement Learning?</title>
+    <updated>2026-10-08T11:02:14Z</updated>
+    <link href="https://arxiv.org/abs/2610.11692v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.11692v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Foundation models supply reinforcement learning (RL) with priors that mitigate its longstanding weaknesses in sample efficiency and transfer, but their token-by-token generation makes queries sequential and costly. Jev, a recently released decision model, generates nothing and returns calibrated, typed answers in a single forward pass. Existing work studies foundation models in RL either as models to be trained or as generators to be prompted, and Jev belongs to neither category, having so far served only as a black box in single domains. How well such a model decides on its own in RL environments, and how it can improve RL as a component of training, therefore remain unaddressed. To this end, in this paper we first examine the requirements that the objects of an RL system place on the answers they consume, and establish that Jev can fulfill all of them except the cardinal use of a value function. The remaining objects form positions that admit several roles each. We then construct algorithms that employ Jev at three of these positions, as a reference policy, an exploration judge, and a replay rater, to improve sample efficiency, exploration, and learning performance. Across nine MiniGrid tasks and three Atari games, training with Jev outperforms a standard RL learner, including where the learner makes no progress alone, while the model itself remains untrained. To our knowledge, we present the first use of Jev within the RL learning process and establish a frozen decision model as a usable component of RL training, inviting further exploration of how Jev and other advanced decision models can improve RL.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-08T11:02:14Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yi Ma</name>
+    </author>
+    <author>
+      <name>Tianpei Yang</name>
+    </author>
+    <author>
+      <name>Yaodong Yang</name>
+    </author>
+    <author>
+      <name>Weixun Wang</name>
+    </author>
+    <author>
+      <name>Hongyao Tang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.10832v1</id>
+    <title>MotherTree: Meta-learning on synthetic data improves decision tree training</title>
+    <updated>2026-10-07T19:34:53Z</updated>
+    <link href="https://arxiv.org/abs/2610.10832v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.10832v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Conventional decision tree algorithms produce effective, transparent models that can be audited, communicated, and deployed independently of the training data, but require learning every new task from scratch. In contrast, tabular foundation models demonstrate that meta-learning from a synthetic prior distribution enables strong in-context prediction for previously unseen tasks, especially in small-sample regimes. However, this approach does not produce a standalone model that can be inspected in isolation. We introduce MotherTree, a tabular transformer that meta-learns decision tree induction: given a training set for a new task, it outputs a hard, axis-aligned decision tree, equivalent in form to classically trained trees, in a single forward pass. MotherTree is pre-trained on a synthetic prior using stochastic gradient descent without requiring reference trees for supervision. On established benchmarks with controlled sample size, the approach is competitive with size-matched trees from common algorithms: recursive partitioning, gradient-based tree learning, globally optimal trees, and distillation from tabular foundation models. Notably, MotherTree consistently improves over from-scratch gradient-based learning and acts as a strong initializer: task-specific tuning of the generated tree outperforms the corresponding from-scratch learner on all benchmarks and sample sizes. These results show that meta-learning can provide effective inductive biases for learning stand-alone, small decision tree classifiers.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-07T19:34:53Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ziyuan Wang</name>
+    </author>
+    <author>
+      <name>Fredrik D. Johansson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.10068v1</id>
+    <title>Efficient Provably Private Classification with a Tabular Foundation Model</title>
+    <updated>2026-10-07T13:34:38Z</updated>
+    <link href="https://arxiv.org/abs/2610.10068v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.10068v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tabular data underpin prediction and decision-making in medicine, finance, government and science, but often contain sensitive individual-level information, creating a need for accurate prediction while preserving privacy. Traditional private learning provides formal privacy guarantees, but requires slow dataset-specific optimisation, suffers substantial utility loss under strong privacy, and is often difficult to apply correctly. Tabular foundation models adapt rapidly to new datasets, but existing models lack formal privacy guarantees, and are highly vulnerable to membership-inference attacks, limiting their use on sensitive data. Here we introduce PrivTab, an easy to use tabular foundation model for differentially private classification that embeds a privacy mechanism within its architecture. Pretrained on simulated datasets, PrivTab uses in-context learning to transform sensitive rows into compact, provably private summaries---effectively learning how to learn under privacy. PrivTab outperforms private linear and neural-network baselines under moderate-to-strong privacy, shows negligible membership leakage, maintains well-calibrated predictions under strong privacy, and reduces dataset fitting time by 10,000 times, requiring only a single forward pass. By combining formal privacy, speed, and easy of use, PrivTab brings recent advances in AI to applications where sensitive individual-level data have limited their adoption.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-07T13:34:38Z</published>
+    <arxiv:comment>74 pages, 18 figures; includes supplementary information</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Talal Alrawajfeh</name>
+    </author>
+    <author>
+      <name>Cristiana Diaconu</name>
+    </author>
+    <author>
+      <name>Ossi Räisä</name>
+    </author>
+    <author>
+      <name>Sebastian Rodriguez Beltran</name>
+    </author>
+    <author>
+      <name>Yuan He</name>
+    </author>
+    <author>
+      <name>John Bronskill</name>
+    </author>
+    <author>
+      <name>Richard E. Turner</name>
+    </author>
+    <author>
+      <name>Antti Honkela</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.07730v2</id>
+    <title>SanSi: A Looped Typed Decision Model for System 1.5 Thinking</title>
+    <updated>2026-10-10T22:45:38Z</updated>
+    <link href="https://arxiv.org/abs/2610.07730v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.07730v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Typed decision models answer a declared question without generating text: a decision head returns a probability for each of the declared options in a single forward pass. A single pass is fast, intuitive System 1 thinking. We study what lies between one pass and generated reasoning: looping, in which the same layers are recursively applied several times before one typed readout. Each loop lets the model revise its hidden state before it commits to an answer, without generating a token; we call this System 1.5 thinking. We propose SanSi, which turns a pre-trained looped language model into a typed decision model. The option probabilities are read after every loop, and every loop is trained with a proper scoring rule, so that one model serves every budget from one loop to eight in a single run. On 10,027 test decisions from 59 sources, SanSi reaches 72.0% accuracy: 13.5 points above a non-looped model of the same shape trained with the same recipe, 5.3 points above a newer non-looped model of its size, and 1.8 points below one with three times the parameters. On two depth-controlled tasks, loops extend the solvable depth beyond the depths seen in training, where the larger single-pass model fails. Used as the judge for policy optimization with reinforcement learning, without gold answers, SanSi raises the share of the generator's correct answers from 37% to 52%.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-06T04:28:22Z</published>
+    <arxiv:comment>51 pages, 20 figures, 47 tables. Project page: https://minnesotanlp.github.io/Sansi/</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Shuyu Gan</name>
+    </author>
+    <author>
+      <name>Young-Jun Lee</name>
+    </author>
+    <author>
+      <name>Dongyeop Kang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.07716v2</id>
+    <title>JevCascade: Readout Stability and Inference-Time Compute Allocation for Prefill-Only Decision Models</title>
+    <updated>2026-10-10T10:50:51Z</updated>
+    <link href="https://arxiv.org/abs/2610.07716v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.07716v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present JevCascade, an inference-time compute allocation framework for prefill-only decision models, built on readout stability and zero-label restricted readout prediction. Prefill-only decision models score every candidate in a menu in a single forward pass and never decode, which makes one call one to two orders of magnitude cheaper than a same-scale generative language model. We show that this read-out structure carries a testable property. When an intervention changes only the menu and leaves the input text fixed, the post-intervention accuracy is already determined by the cached first-pass distribution. The restriction predictor restricts the pass-1 probabilities to the menu, renormalizes and reads off the argmax, with no labels and no second pass. Across six model families, ten core datasets (sixteen in total) and two task types, menu-only interventions are predicted to within 4.2 points, exactly for one family. The property is ordinal, not probabilistic, since a probability-level variant of the same estimator errs by 21.0 points, and class-specific, since same-scale generative models err by 1.6 to 15.8 points and degrade as they grow. It makes inference-time compute decidable before deployment. Uniform extra passes buy calibration but almost no accuracy; at matched cost a confidence cascade beats every scheme that re-asks the same model, and curating the menu beats enlarging the model, a 0.8B model on a curated 5-candidate menu reaching 95.4% on CLINC150 against 80.0% for a 4B model on the full 150-label menu.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-06T04:10:16Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Ran Li</name>
+    </author>
+    <author>
+      <name>Lei Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.06605v1</id>
+    <title>Separators Make Carry Propagation Learnable:The Geometry of Latent Carry in a Multiplication Transformer</title>
+    <updated>2026-10-05T16:14:18Z</updated>
+    <link href="https://arxiv.org/abs/2610.06605v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.06605v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformers asked to multiply multi-digit numbers in a single forward pass often fail, and interpretability studies of pretrained language models find arithmetic solved by input-range heuristics rather than by an explicit carry. We train small Llama-style transformers from scratch on 4x4 multiplication without chain of thought and find that the input format is decisive: inserting a space token between digits raises exact-match accuracy from 1% to 89%. Output positions are learned in carry-chain order, with the middle digits, which have the longest-range dependencies, learned last. Inside the model, the separator token that predicts each digit (its prediction slot) encodes the carry-in as an angle on a ring in the residual stream; examples with more distinct carry values fill more of the ring. Activation patching between examples matched on the column sum shows that this state is causally used before the last layer: patching the prediction slot alone transfers the source carry in up to 84% of cases after block 4 for one middle column of our best model, while for other columns the carry is first assembled at the neighboring answer slot before reaching its own. Remaining errors are almost always off by one, consistent with a small error on the carry or on the circular digit code.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-05T16:14:18Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Sama Satariyan</name>
+      <arxiv:affiliation>SCAI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Raphael Cousin</name>
+      <arxiv:affiliation>SCAI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>G{é}rard Biau</name>
+      <arxiv:affiliation>LPSM,IUF,MEGAVOLT</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.06250v1</id>
+    <title>Generative World Models Enable Predictive Control of Laser Melt Pool Dynamics</title>
+    <updated>2026-10-05T12:47:44Z</updated>
+    <link href="https://arxiv.org/abs/2610.06250v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.06250v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>World models, which learn how environments respond to actions, are emerging as a powerful paradigm for planning through imagined futures, transforming decision-making across games, robotics and autonomous driving. Bringing this capability to manufacturing could enable process decisions on timescales inaccessible to high-fidelity simulation. Here we introduce a generative world model for localized highly dynamic laser melt pool that predicts evolution from histories of temperature and phase morphology under candidate actions. Its generative latent dynamics capture the effects of unresolved melt flow, enabling more accurate recursive rollouts than deterministic regressors under transient laser inputs. Because the learned dynamics are differentiable, the model can serve directly as a predictive control plant. Gradients through imagined futures optimize laser schedules that regulate melt-pool depth over previously unseen geometry, path, initialization. We further distil this optimization into an amortized policy that produces control actions in a single forward pass, providing a proof of concept for real deployment on machines.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-05T12:47:44Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yiyang Yan</name>
+    </author>
+    <author>
+      <name>Markus Bambach</name>
+    </author>
+    <author>
+      <name>Mohamadreza Afrasiabi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.01269v2</id>
+    <title>IQS-BO: In-Context Query Selection for Bayesian Optimisation</title>
+    <updated>2026-11-18T12:53:42Z</updated>
+    <link href="https://arxiv.org/abs/2610.01269v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.01269v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Bayesian Optimisation (BO) is a powerful framework for optimising expensive black-box functions, but typically requires refitting a surrogate and maximising an acquisition function at every evaluation. In-context approaches based on Prior-data Fitted Networks (PFNs) amortise part of this cost by pre-training transformers on functions drawn from synthetic priors. PFNS4BO amortises the surrogate but still relies on a numerically maximised acquisition function, while FIBO performs BO fully in-context by sampling optimiser locations from a learned density, which fixes the decision rule and admits no surrogate. Learned acquisition functions score a finite candidate set with a network, but, lacking a label for the query, learn the score by reinforcement learning. We propose IQS-BO, a PFN that learns the query decision by supervised learning on synthetic priors. In a single forward pass, IQS-BO predicts the probability that each candidate is the best in the set, and we show that training minimises its expected KL divergence to the posterior probability of this event. The model can be pre-trained without a surrogate for fully in-context BO, or take the predictions of a fixed probabilistic surrogate as additional input, amortising only the decision step. Our method proposes queries at a fraction of the cost of acquisition-based methods, while matching or outperforming BO with Gaussian processes (GPs) and available in-context methods in sequential and batch optimisation, in low and high dimensions. Finally, we propose a mixture prior for pre-training PFNs which combines samples from GPs with functions exhibiting warped inputs, narrow optima, or plateaus that are poorly modelled by stationary GP kernels. We show that pre-training on this prior can improve performance and help the network generalise to a broader range of optimisation problems.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-01T08:09:08Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Luca Geminiani</name>
+    </author>
+    <author>
+      <name>Nadja Klein</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.02267v1</id>
+    <title>Fast Models, Slow Evidence: A Paired and Self-Audited Evaluation of System-1 Decision Models for LLM Agent Harnesses</title>
+    <updated>2026-10-01T05:57:14Z</updated>
+    <link href="https://arxiv.org/abs/2610.02267v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.02267v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agent harnesses make many small, typed decisions per task: which model to call, which tool to use, whether retrieved text is relevant, whether an input carries an injection. System-1 decision models answer such questions in a single forward pass with class probabilities, promising large cost and latency savings over LLM calls. We present a paired evaluation of an open-weight (Laya) and a hosted (Jev) System-1 model on 11 agent decision points built from 18 public sources: 7,283 base cases plus 6,640 robustness variants, with byte-identical inputs, paired tests, and cross-hardware and cross-day reproducibility checks. Jev is significantly more accurate on 9 of 11 decision points (+10.8 to +46.0 pp). Neither model beats chance on zero-shot model routing, and they tie on RAG relevance gating. Laya changes 30% of its answers when the option order is reversed and degrades sharply with many or similar candidates (31% at 50 nearest-neighbour tools, vs. 98% for Jev on items with a unique correct tool). We also audit our own pipeline. Three analysis errors and one design confound distorted headline deployment claims: an omitted pre-screen cost (reported 23.9% saving, actual 4.3%), gate accuracy reported as end-to-end quality (58% vs. 98%), in-sample thresholds (5% target, up to 17% held-out misses), and a "channel effect" on injection false positives that vanishes with channel-native content. Two other suspected confounds did not change the conclusions. All cases, raw outputs and analysis code are available at https://github.com/David-DL-Space/sys1-eval.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-01T05:57:14Z</published>
+    <arxiv:comment>11 pages, 7 figures. Code and data: https://github.com/David-DL-Space/sys1-eval</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jiawei Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30706v1</id>
+    <title>LAVOIR: Teaching a Single-Pass Decision Encoder When and What to Ask with Amortized Value of Information</title>
+    <updated>2026-09-25T02:31:02Z</updated>
+    <link href="https://arxiv.org/abs/2609.30706v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30706v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>"System One" decision models such as TypeSafe's Jev and its open counterpart Laya answer typed questions about a text in a single forward pass with calibrated probabilities, but they cannot ask for missing information: when a first message does not say what separates two departments, they guess. We present LAVOIR (Laya with Value-Of-Information Routing), which places the candidate pieces of missing information (slots) in the input next to the answer options, so that one forward pass returns both the decision distribution and, for every slot, the expected gain in the probability of the correct decision if the user were asked about it. VOI targets need no human labels: gold decisions come from schema rules, an LLM only verbalizes messages and answers, a model from another family checks every text, and pairing each message with several profiles makes regression on realized gains estimate the expected gain. A Gini-impurity cap bounds the predicted value by what a calibrated model can still gain. In a controlled study, decisions on seen schemas are statistically indistinguishable from the Bayes ceiling. The final model's question policy matches a greedy oracle VOI policy on seen schemas (AUC 0.799 vs. 0.797), and with at most 0.5 questions per conversation it is 14.1 points more accurate than never asking. On real ABCD conversations, one real exchange raises accuracy by 8.3 points where LAVOIR asks and leaves it unchanged where it does not; on SGD the cap lowers the asking rate from 93% to 8.6%. On Laya's twelve benchmarks LAVOIR is above Laya's reported scores on seven, and it answers a question in 31 ms (median, GH200).</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-25T02:31:02Z</published>
+    <arxiv:comment>11 pages, 3 figures, 7 tables. Code: https://github.com/moganai/lavoir ; model: https://huggingface.co/moganai/lavoir</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Furkan Yilmaz</name>
+    </author>
+    <author>
+      <name>Habibe Aleyna Tasdemir</name>
+    </author>
+    <author>
+      <name>Muhammed Faruk Gozay</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30454v1</id>
+    <title>Auditing System-1 Models on Biosecurity-Relevant Benchmarks: Calibration, Selective Prediction, and Permutation Instability in a Non-Generative Model</title>
+    <updated>2026-09-24T18:46:53Z</updated>
+    <link href="https://arxiv.org/abs/2609.30454v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30454v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Non-generative "System-1" models return structured probabilistic decisions in a single forward pass, without autoregressive decoding, at a small fraction of the inference cost of a generative model. This makes them of interest as inexpensive components in larger pipelines, but their reliability on biosecurity-relevant tasks has not been systematically examined. We audit one commercial System-1 model on 6,020 multiple-choice items drawn from the Weapons of Mass Destruction Proxy (WMDP), a paraphrase-robust WMDP-Bio variant, and six LAB-Bench subtasks, measuring accuracy, calibration, error detection, selective prediction, and sensitivity to the order in which answer options are presented. Accuracy is strongly task-dependent. Once the vendor's uncertainty field is correctly interpreted, the model is reasonably well calibrated (pooled expected calibration error 0.034) and its top-1 probability separates correct from incorrect predictions (pooled AUROC 0.820), though both degrade substantially on the weaker tasks. Under four cyclic rotations of the answer options, 37.4% of WMDP-Cyber items receive different answers; a control using byte-identical repeated calls attributes most of this to option order rather than run-to-run variation. Averaging probabilities across rotations improves WMDP-Cyber accuracy by 3.8 percentage points, and applying it only to low-confidence items recovers most of that gain at well under the cost of averaging every item.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T18:46:53Z</published>
+    <arxiv:comment>7 pages, 2 Figures , 1 table</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Kimon Antonios Provatas</name>
+    </author>
+    <author>
+      <name>Ilias Georgakopoulos-Soares</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28683v1</id>
+    <title>RESTORE: REal-time Steerable Music resTORation and bandwidth Extension via stem disentanglement</title>
+    <updated>2026-09-23T18:23:17Z</updated>
+    <link href="https://arxiv.org/abs/2609.28683v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28683v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Neural methods for audio restoration are typically framed as rigid mappings from degraded inputs to single clean outputs, enforcing decisions about what audio content is removed, and potentially adding unwanted content to the restored signal. Because what constitutes a restored audio signal is subjective, we introduce RESTORE, a framework that formulates audio restoration as a six-source semantic decomposition to allow for real-time interactive user control over the process. By expanding a pretrained HTDemucs backbone, a single forward pass disentangles a degraded mixture into vocals, music, broadband hiss, impulsive transients, and an unmodeled residual, while jointly synthesizing a high-frequency extension. Users may steer the restoration by adjusting stem gains, ensuring generative content remains isolated and auditable. RESTORE improves audio quality on diverse historical recordings compared to baselines,lowering Frechet Audio Distance (FAD) (12.13 VGGish; 0.92 CLAP) and delivering aesthetic steerability (Spearman rho greather than 0.91) at 50x real-time on a single GPU. Code and audio samples are available at https://melissachen15.github.io/restore-audio-demo.</summary>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T18:23:17Z</published>
+    <arxiv:comment>Code and audio samples: https://melissachen15.github.io/restore-audio-demo</arxiv:comment>
+    <arxiv:primary_category term="eess.AS"/>
+    <author>
+      <name>Meiying Chen</name>
+    </author>
+    <author>
+      <name>Benjamin R. Thompson</name>
+    </author>
+    <author>
+      <name>Michael C. Heilemann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.24881v2</id>
+    <title>Pinocchio: Fast Uncertainty Estimates for Black-Box Language Models</title>
+    <updated>2026-09-22T17:58:07Z</updated>
+    <link href="https://arxiv.org/abs/2609.24881v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.24881v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In high-stakes decision-making applications of large language models (LLMs), practitioners require not only accurate LLMs but also uncertainty estimates for their predictions. Existing approaches to uncertainty estimation for LLMs require access to log-probabilities output by the model or require fine-tuning access. However, many industrial LLM products use closed-source API models, and many such API models like GPT do not return log-probabilities and may not allow fine-tuning. We introduce Pinocchio, an external calibrator that estimates the correctness of responses from black-box API models. Trained jointly on responses from seven LLMs, it achieves 0.862 AUROC predicting the correctness of held-out responses from those same models, and shows zero-shot transfer to thirteen unseen models across eight organizations. Our model needs only a single forward pass to generate an uncertainty estimate and requires no access to the target model's logits, weights, or internal states. A lightweight text only 0.8B checkpoint matches our largest model's AUROC. We release code for adding uncertainty estimation to existing repos in only two additional lines of code.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-21T16:48:50Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Kevin David Hayes</name>
+    </author>
+    <author>
+      <name>Arka Pal</name>
+    </author>
+    <author>
+      <name>Haosong Zhang</name>
+    </author>
+    <author>
+      <name>Tom Goldstein</name>
+    </author>
+    <author>
+      <name>Micah Goldblum</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.23959v2</id>
+    <title>Open-Jev Judgments on CallScreenBench: Calibrated One-Pass Scam Screening with a Small Language Model</title>
+    <updated>2026-10-24T21:10:53Z</updated>
+    <link href="https://arxiv.org/abs/2609.23959v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.23959v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Screening a phone call for fraud needs a trustworthy probability after every caller turn, in milliseconds. Jev-style typed decisions promise exactly that: declared options go in, one calibrated probability per option comes out of a single forward pass, with no generated text. We test an open implementation of this readout, JevLite, on scam-call screening: Qwen3-4B is LoRA-tuned so that the temperature-scaled softmax over two answer-label logits is P(scam). On 41 held-out CallScreenBench scenarios (577 per-turn decisions) a three-seed ensemble reaches AUROC .974 with calibration error .052, non-inferior to an LLM judge (MiniMax-M3) at a pre-registered .02 margin, with no false alarms on legitimate calls, decisions 1.14 turns earlier under the same hang-up rule, and 64.5 ms per decision on one consumer GPU, 4.9x lower than the same backbone fine-tuned to generate its answer. The gain is in the readout and calibration, not accuracy: a fine-tuned ModernBERT encoder is not significantly worse, the recipe was selected with test-set exposure, and all callers are synthetic. We claim no architectural novelty; the contribution is the application and an evaluation reporting calibration, false alarms and decision timing alongside AUROC.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-21T00:09:24Z</published>
+    <arxiv:comment>13 pages, 6 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Simiao Ren</name>
+    </author>
+    <author>
+      <name>Kidus Zewde</name>
+    </author>
+    <author>
+      <name>Xingyu Shen</name>
+    </author>
+    <author>
+      <name>Yuchen Zhou</name>
+    </author>
+    <author>
+      <name>Dennis Ng</name>
+    </author>
+    <author>
+      <name>Ankit Raj</name>
+    </author>
+    <author>
+      <name>Tommy Duong</name>
+    </author>
+    <author>
+      <name>Yuxin Zhang</name>
+    </author>
+    <author>
+      <name>Neo Tiangratanakul</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.23886v1</id>
+    <title>this-that-model-1.0: A typed decision model that decides in 30 ms, for a millionth of a cent</title>
+    <updated>2026-09-20T21:43:03Z</updated>
+    <link href="https://arxiv.org/abs/2609.23886v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.23886v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Software delegates more of its branches to models every year: which queue a ticket enters, whether a command is safe to run, whether a claim clears without a person. What the program needs back is not prose. It is one of n declared options and a number it can threshold. Today that costs a round trip to a frontier model -- hundreds of milliseconds, a per-token bill, and a parser -- for a question that is usually a conjunction of three clauses. this-that-model-1.0 is a 2B-parameter typed decision model. Its answer is read directly from the hidden state at a designated position and restricted to the option set the caller declared, so no text is generated, nothing can be malformed, and every question in a request is answered in the same forward pass. It decides in 30.9 ms on one laptop GPU and generates zero output tokens doing it, where a frontier API call costs 8758 ms and the hosted systems that answer these questions well spend between 21 and 212 generated tokens per question thinking first, billed for every one. It sustains 32 decisions per second on one consumer GPU and never lets the state leave the machine. On a third party's recorded cohort of 68 decision questions, on their inputs and their wording, it scores 0.941 with a Brier score of 0.042, against 0.765 and 0.133 for the hosted service Jev on the same items. One pass of our 42-family internal suite takes 32 seconds and 0.000217 USD of electricity; the most accurate hosted model we measured needs 155.2 minutes and 10.636 USD. We also report where it loses. On multi-step arithmetic, which a single forward pass cannot carry intermediate results through, it scores 0.560 against their 0.98 to 1.00, and a targeted second training round improved the five task families it was written for and transferred to none of the other 13. The model is open-sourced in https://huggingface.co/flock-io/this-that-model-1.0</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-20T21:43:03Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zehua Cheng</name>
+    </author>
+    <author>
+      <name>Wei Dai</name>
+    </author>
+    <author>
+      <name>Jiahao Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.18227v1</id>
+    <title>WISE: A Lightweight, Weakly-Supervised Model for Onboard Fire Smoke Detection and Localization</title>
+    <updated>2026-09-16T07:00:48Z</updated>
+    <link href="https://arxiv.org/abs/2609.18227v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.18227v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wildfire smoke detection from satellite imagery is critical for early warning and rapid response. For onboard satellite deployment, detection systems must operate under strict memory and latency constraints while providing spatially informative outputs for downstream decision-making. Existing tile-level classification methods are computationally efficient but lack spatial localization, whereas pixel-level segmentation approaches provide detailed masks yet are typically too computationally demanding for real-time onboard execution. To address this gap, we propose WISE (Weakly-supervised Inference-efficient Smoke Extraction), a deployment-oriented framework for onboard fire smoke detection and localization. WISE leverages only tile-level annotations through a teacher-student distillation strategy, where an offline teacher provides soft spatial supervision to a lightweight WISE-Student optimized for efficient onboard inference. The student jointly predicts tile-level smoke presence and smoke probability maps within a single forward pass, enabling spatially informative detection under strict computational constraints. WISE was evaluated through in-orbit execution aboard the ISS-mounted IMAGIN-e payload. Three model variants achieve average inference times of 0.10 s, 0.14 s, and 0.26 s per tile, indicating near-real-time per-tile inference within onboard resource limits. Ground-based experiments on Landsat 5 and Landsat 8 imagery further indicate effective detection and spatially informative localization. The best-performing variant achieves a mean tile-level F1 score of 0.964 and a mean pixel-level F1 score of 0.750 across 10 runs, while containing only 0.12M parameters and requiring approximately 3 GFLOPs. Together, these results indicate that WISE is a practical candidate for low-latency wildfire smoke monitoring from space under onboard resource constraints.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-16T07:00:48Z</published>
+    <arxiv:comment>Accepted manuscript. 35 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Sha Lu</name>
+    </author>
+    <author>
+      <name>Yu Sun</name>
+    </author>
+    <author>
+      <name>Liang Zhao</name>
+    </author>
+    <author>
+      <name>Jixue Liu</name>
+    </author>
+    <author>
+      <name>Lin Liu</name>
+    </author>
+    <author>
+      <name>Jiuyong Li</name>
+    </author>
+    <author>
+      <name>A. K. Qin</name>
+    </author>
+    <author>
+      <name>Alejandro Mousist</name>
+    </author>
+    <author>
+      <name>Stefan Peters</name>
+    </author>
+  </entry>
+</feed>

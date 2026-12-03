@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/h8dFbJtlKzyJ1puGAre8tSuit74</id>
+  <title>arXiv Query: search_query=abs:"decision model" AND abs:typed&amp;id_list=&amp;start=200&amp;max_results=200</title>
+  <updated>2026-11-25T10:05:23Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22decision+model%22+AND+abs:typed&amp;start=200&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>140</opensearch:totalResults>
+  <opensearch:startIndex>200</opensearch:startIndex>
+</feed>
